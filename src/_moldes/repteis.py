@@ -168,9 +168,23 @@ def caminho_enrolado(raio, r_int=None, voltas=1.7, passo=None, alt=None, n_volta
         a = 2 * math.pi * voltas * i / n
         r = r_int + passo * a / (2 * math.pi)
         pts.append((r * math.cos(a), r * math.sin(a), raio))
-    pescoco = [(r_int * 0.35, -r_int * 1.15, raio + alt), (r_int * 0.8, -r_int * 0.75, raio + alt * 0.85),
-               (r_int * 1.05, -r_int * 0.3, raio + alt * 0.45)]
-    return pescoco + pts
+    # pescoço: continua a espiral para dentro (sentido horário) subindo em rampa suave, e a cabeça fica alta e na
+    # horizontal sobre o vão central, bem acima das voltas; depois tudo gira para a cabeça apontar para -Y
+    h = raio + alt * 1.4
+    pescoco = []
+    n_p = 7
+    for k in range(n_p, 0, -1):
+        t = k / n_p
+        a = -math.radians(165) * t
+        r = r_int * (1 - 0.5 * t)
+        s = min(1.0, t / 0.75)
+        z = raio + (h - raio) * (s * s * (3 - 2 * s))
+        pescoco.append((r * math.cos(a), r * math.sin(a), z))
+    tudo = pescoco + pts
+    d = Vector(tudo[0]) - Vector(tudo[1])
+    giro = math.atan2(-1, 0) - math.atan2(d.y, d.x)
+    c, s_ = math.cos(giro), math.sin(giro)
+    return [(x * c - y * s_, x * s_ + y * c, z) for x, y, z in tudo]
 
 
 def caminho_s(comp, amp, ondas=1.5, raio=0.03, n=26, fase=0.0, ergue=0.0):

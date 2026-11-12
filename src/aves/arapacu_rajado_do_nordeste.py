@@ -1,4 +1,4 @@
-"""Arapaçu-rajado-do-nordeste agarrado a um tronco: pardo com gotas e estrias creme na cabeça, nas costas e no peito, asas e cauda ruivas apoiada no tronco e bico longo e reto."""
+"""Arapaçu-rajado-do-nordeste pousado num galho: pardo com gotas e estrias creme na cabeça, nas costas e no peito, asas e cauda ruivas apoiada no tronco e bico longo e reto."""
 import os
 import random
 import sys
@@ -30,10 +30,9 @@ def construir():
     M.passarinho(
         cores=dict(dorso='marrom_medio', ventre='aves_passeriformes_pardo', peito='aves_passeriformes_pardo',
                    cabeca='marrom_medio', asa='ruivo', cauda='ferrugem', bico='grafite', pata='grafite'),
-        corpo=(0.85, 1.15, 0.9), cabeca=0.1, bico=dict(comp=0.2, r=0.02, curva=0.05, angulo=55),
-        cauda=dict(forma='pontuda', comp=0.36, larg=0.08, queda=22), inclinacao=72, pose='tronco', perna=0.1,
-        corpo_extra=corpo, cabeca_extra=cabeca, galho_cor='madeira',
-        galho=dict(r=0.065, baixo=-0.5, cima=0.4))
+        corpo=(0.85, 1.15, 0.9), cabeca=0.1, bico=dict(comp=0.2, r=0.02, curva=0.05, angulo=-6),
+        cauda=dict(forma='pontuda', comp=0.36, larg=0.08, queda=22), inclinacao=40, pose='galho', perna=0.08,
+        corpo_extra=corpo, cabeca_extra=cabeca, galho_cor='madeira')
 
 
 L.principal(__file__, construir)

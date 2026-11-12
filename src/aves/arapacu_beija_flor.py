@@ -1,4 +1,4 @@
-"""Arapaçu-beija-flor agarrado a um tronco: bico vermelho muito longo e curvo como uma foice, cabeça e peito pardos rajados de creme, costas, asas e cauda ruivas."""
+"""Arapaçu-beija-flor pousado num galho: bico vermelho muito longo e curvo como uma foice, cabeça e peito pardos rajados de creme, costas, asas e cauda ruivas."""
 import os
 import sys
 
@@ -29,10 +29,9 @@ def construir():
         cores=dict(dorso='ferrugem', ventre='aves_passeriformes_pardo', peito='aves_passeriformes_pardo',
                    cabeca='aves_passeriformes_pardo', asa='ruivo', cauda='ferrugem', bico='aves_passeriformes_bico_rosado',
                    pata='grafite'),
-        corpo=(0.85, 1.15, 0.9), cabeca=0.1, bico=dict(comp=0.36, r=0.018, curva=0.5, angulo=68),
-        cauda=dict(forma='pontuda', comp=0.34, larg=0.08, queda=22), inclinacao=72, pose='tronco', perna=0.1,
-        corpo_extra=corpo, cabeca_extra=cabeca, galho_cor='madeira_escura',
-        galho=dict(r=0.06, baixo=-0.5, cima=0.4))
+        corpo=(0.85, 1.15, 0.9), cabeca=0.1, bico=dict(comp=0.36, r=0.018, curva=0.5, angulo=12),
+        cauda=dict(forma='pontuda', comp=0.34, larg=0.08, queda=22), inclinacao=40, pose='galho', perna=0.08,
+        corpo_extra=corpo, cabeca_extra=cabeca, galho_cor='madeira_escura')
 
 
 L.principal(__file__, construir)
