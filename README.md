@@ -4,6 +4,8 @@
 
 ![Low poly 3D models of threatened Brazilian animals side by side: mammals, birds, reptiles, amphibians, fishes and invertebrates](previews/capa.jpg)
 
+▶️ **[Watch the video on YouTube](https://www.youtube.com/watch?v=-u2Lek6Usvs)** · **[Download on itch.io](https://kkyqr.itch.io/threatened-brazilian-fauna-low-poly-kit)** (free, optional donation)
+
 > **Short answer:** the Threatened Brazilian Fauna Low Poly Kit (*Kit Fauna Ameaçada Low Poly*) is a **free, public
 > domain (CC0 1.0)** pack of **low poly 3D models in glTF/GLB** of Brazilian animals that are **threatened with
 > extinction** — jaguar, golden lion tamarin, giant anteater, Lear's macaw, harpy eagle, leatherback turtle, goliath

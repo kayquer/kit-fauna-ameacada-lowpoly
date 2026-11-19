@@ -4,6 +4,8 @@
 
 ![Modelos 3D low poly de animais brasileiros ameaçados lado a lado: mamíferos, aves, répteis, anfíbios, peixes e invertebrados](previews/capa.jpg)
 
+▶️ **[Assista ao vídeo no YouTube](https://www.youtube.com/watch?v=-u2Lek6Usvs)** · **[Baixe no itch.io](https://kkyqr.itch.io/threatened-brazilian-fauna-low-poly-kit)** (grátis, doação opcional)
+
 > **Resposta curta:** o Kit Fauna Ameaçada Low Poly é um pacote **livre, em domínio público (CC0 1.0)**, de
 > **modelos 3D low poly em glTF/GLB** de animais brasileiros **ameaçados de extinção** — onça-pintada,
 > mico-leão-dourado, tamanduá-bandeira, arara-azul-de-lear, gavião-real, tartaruga-de-couro, mero, tubarões, raias,
