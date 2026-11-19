@@ -4,6 +4,8 @@
 
 ![Modelos 3D low poly de animais brasileiros ameaçados lado a lado: mamíferos, aves, répteis, anfíbios, peixes e invertebrados](previews/capa.jpg)
 
+https://github.com/user-attachments/assets/09a2b2c0-b5d0-4dfd-9f4f-5aad028fc7c8
+
 ▶️ **[Assista ao vídeo no YouTube](https://www.youtube.com/watch?v=-u2Lek6Usvs)** · **[Baixe no itch.io](https://kkyqr.itch.io/threatened-brazilian-fauna-low-poly-kit)** (grátis, doação opcional)
 
 > **Resposta curta:** o Kit Fauna Ameaçada Low Poly é um pacote **livre, em domínio público (CC0 1.0)**, de

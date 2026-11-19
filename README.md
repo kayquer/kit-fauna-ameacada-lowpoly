@@ -4,6 +4,8 @@
 
 ![Low poly 3D models of threatened Brazilian animals side by side: mammals, birds, reptiles, amphibians, fishes and invertebrates](previews/capa.jpg)
 
+https://github.com/user-attachments/assets/09a2b2c0-b5d0-4dfd-9f4f-5aad028fc7c8
+
 ▶️ **[Watch the video on YouTube](https://www.youtube.com/watch?v=-u2Lek6Usvs)** · **[Download on itch.io](https://kkyqr.itch.io/threatened-brazilian-fauna-low-poly-kit)** (free, optional donation)
 
 > **Short answer:** the Threatened Brazilian Fauna Low Poly Kit (*Kit Fauna Ameaçada Low Poly*) is a **free, public
