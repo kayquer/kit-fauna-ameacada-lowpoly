@@ -1,6 +1,6 @@
 # Kit Fauna Ameaçada Low Poly: animais ameaçados de extinção do Brasil em 3D low poly, livres (CC0)
 
-**🇬🇧 [Read in English](README.md)** · 🇧🇷 Português
+🇬🇧 [English](README.md) · 🇧🇷 Português · 🇪🇸 [Español](README.es.md)
 
 ![Modelos 3D low poly de animais brasileiros ameaçados lado a lado: mamíferos, aves, répteis, anfíbios, peixes e invertebrados](previews/capa.jpg)
 

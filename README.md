@@ -1,6 +1,6 @@
 # Threatened Brazilian Fauna Low Poly Kit: free CC0 low poly 3D animals at risk of extinction
 
-🇬🇧 English · **🇧🇷 [Leia em português](README.pt-BR.md)**
+🇬🇧 English · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 [Español](README.es.md)
 
 ![Low poly 3D models of threatened Brazilian animals side by side: mammals, birds, reptiles, amphibians, fishes and invertebrates](previews/capa.jpg)
 
