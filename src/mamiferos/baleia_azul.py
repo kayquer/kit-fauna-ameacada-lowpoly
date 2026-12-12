@@ -33,8 +33,7 @@ def construir():
     rnd = random.Random(5)
     for _ in range(18):
         y = rnd.uniform(-0.6, 0.55)
-        pos, rot = L.na_superficie((0, 0.33), (0.15 if y < 0.2 else 0.11, 0.15 if y < 0.2 else 0.11),
-                                   rnd.uniform(20, 160), y)
+        pos, rot = M.na_perfil(perfil, rnd.uniform(20, 160), y)
         L.mancha(pos, (0.025, 0.04, 0.008), 'prata_azulada', rot=rot)
 
 

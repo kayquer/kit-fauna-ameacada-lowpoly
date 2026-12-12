@@ -19,7 +19,7 @@ def construir():
     M.mancha_cabeca(G, 75, -40, (0.6, 0.8, 0.14), 'branco')          # bochecha e garganta brancas
     M.mancha_cabeca(G, 0, -55, (0.6, 0.6, 0.14), 'branco', par=False)
     for s, a in ((0.25, -40), (0.05, -38), (-0.15, -45), (0.35, -70)):
-        M.mancha_corpo(G, a, s, (0.6, 0.55, 0.25), 'branco')                # flancos e peito brancos
+        M.mancha_corpo(G, a, s, (0.6, 0.55, 0.07), 'branco', k=1.0)                # flancos e peito brancos
 
 
 L.principal(__file__, construir)

@@ -302,6 +302,17 @@ def corpo_aquatico(perfil, cor, ventre=None, lados=8, ventre_esc=(0.82, 0.62), v
                [(rx * ventre_esc[0], rz * ventre_esc[1]) for y, z, rx, rz in sel], ventre, lados=6)
 
 
+def na_perfil(perfil, ang, y, fator=0.95):
+    """Ponto na pele de um corpo_aquatico (seção interpolada do perfil na posição y) → (pos, rot) de uma mancha.
+    `fator` < 1 encosta a mancha nas faces do tubo facetado (que ficam dentro da elipse dos vértices)."""
+    for (y0, z0, rx0, rz0), (y1, z1, rx1, rz1) in zip(perfil, perfil[1:]):
+        if y0 <= y <= y1:
+            t = (y - y0) / (y1 - y0)
+            z, rx, rz = z0 + (z1 - z0) * t, rx0 + (rx1 - rx0) * t, rz0 + (rz1 - rz0) * t
+            return L.na_superficie((0, z), (rx * fator, rz * fator), ang, y)
+    raise ValueError(y)
+
+
 def caudal(pos, larg, comp, cor, esp=0.02, forma='baleia'):
     """Nadadeira caudal horizontal (vista de cima) com a raiz em pos. 'baleia' = lobos pontudos; 'remo' = peixe-boi."""
     w, c = larg / 2, comp

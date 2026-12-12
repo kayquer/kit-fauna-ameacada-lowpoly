@@ -13,15 +13,31 @@ CATEGORIA = 'CR'
 TAMANHO_REAL = 2.5
 
 
+_YS = (-1.0, -0.85, -0.5, 0.0, 0.45, 0.75)
+_ZS = (0.5, 0.52, 0.55, 0.55, 0.52, 0.5)
+_RS = ((0.08, 0.1), (0.22, 0.24), (0.3, 0.33), (0.28, 0.3), (0.16, 0.18), (0.06, 0.09))
+
+
+def _na_pele(ang, y, fator):
+    """Ponto na pele do corpo (seção interpolada do tubo na posição y), para manchas e olhos não flutuarem."""
+    for i in range(len(_YS) - 1):
+        if _YS[i] <= y <= _YS[i + 1]:
+            t = (y - _YS[i]) / (_YS[i + 1] - _YS[i])
+            z = _ZS[i] + (_ZS[i + 1] - _ZS[i]) * t
+            rx = _RS[i][0] + (_RS[i + 1][0] - _RS[i][0]) * t
+            rz = _RS[i][1] + (_RS[i + 1][1] - _RS[i][1]) * t
+            return L.na_superficie((0, z), (rx * fator, rz * fator), ang, y)
+    raise ValueError(y)
+
+
 def construir():
     # corpo: boca (-Y) ao pedúnculo da cauda (+Y), seção alta (rz) e um pouco larga (rx)
-    L.tubo([(0, -1.0, 0.5), (0, -0.85, 0.52), (0, -0.5, 0.55), (0, 0.0, 0.55), (0, 0.45, 0.52), (0, 0.75, 0.5)],
-           [(0.08, 0.1), (0.22, 0.24), (0.3, 0.33), (0.28, 0.3), (0.16, 0.18), (0.06, 0.09)], 'oliva_escuro', lados=8)
+    L.tubo([(0, y, z) for y, z in zip(_YS, _ZS)], list(_RS), 'oliva_escuro', lados=8)
     L.tubo([(0, -0.95, 0.42), (0, -0.4, 0.33), (0, 0.4, 0.4)], [(0.12, 0.06), (0.2, 0.08), (0.08, 0.04)],
            'pardo', lados=6)   # ventre mais claro
     # boca grande (lábio escuro)
     L.caixa((0.18, 0.04, 0.04), (0, -1.0, 0.45), 'marrom_escuro')
-    L.olhos((0.13, -0.78, 0.63), 0.03)
+    L.olhos(_na_pele(40, -0.78, 0.95)[0], 0.03)
     # cauda arredondada
     L.lamina([(0, -0.02), (0.25, -0.22), (0.33, 0.0), (0.25, 0.22), (0, 0.02)], 0.03, 'oliva_escuro',
              pos=(0, 0.72, 0.5))
@@ -36,7 +52,7 @@ def construir():
     for _ in range(24):
         y = rnd.uniform(-0.7, 0.5)
         ang = rnd.choice((rnd.uniform(15, 80), rnd.uniform(100, 165)))
-        pos, rot = L.na_superficie((0, 0.55), (0.29, 0.31), ang, y)
+        pos, rot = _na_pele(ang, y, 0.95)
         L.mancha(pos, (0.045, 0.06, 0.015), 'marrom_escuro', rot=rot)
 
 

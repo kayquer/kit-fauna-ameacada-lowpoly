@@ -62,6 +62,8 @@ L.PALETA.update({
     'invertebrados_rosa_odonata': '#e0607e',
     'invertebrados_azul_odonata': '#3aa6e6',
     'invertebrados_preto_azulado': '#1f2a44',
+    'invertebrados_azul_aranha': '#3f63b4',    # caranguejeira-azul
+    'invertebrados_pelo_aranha': '#4a3a4e',    # abdome peludo da caranguejeira-azul
 })
 
 

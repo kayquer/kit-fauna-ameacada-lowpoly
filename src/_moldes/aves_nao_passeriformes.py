@@ -44,6 +44,10 @@ L.PALETA.update({
     X + 'bordo': '#7a2a22',           # cara bordô das tiribas
     X + 'azulona': '#5f6f86',         # azulona
     X + 'ferrugem_claro': '#c5683a',  # rolinha-do-planalto, papo do maçarico
+    X + 'azul_ararinha': '#3568b8',   # ararinha-azul
+    X + 'cinza_ararinha': '#9db3c9',  # cabeça cinza-azulada da ararinha-azul
+    X + 'cinza_aguia': '#8f969c',     # águia-cinzenta
+    X + 'pele_azulada': '#cfe0ee',    # face nua da jacutinga
 })
 
 

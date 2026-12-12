@@ -8,7 +8,7 @@
   "ameaca": "CR",
   "tamanho_real_m": 0.025,
   "tris": 544,
-  "kb": 40.0,
+  "kb": 39.9,
   "descricao": "Perereca-de-alcatrazes erguida: perereca esguia bege-acinzentada de focinho pontudo, pernas muito longas e discos nos dedos.",
   "inaturalist": "https://www.inaturalist.org/taxa/1530442",
   "wikipedia": "https://en.wikipedia.org/wiki/Ololygon_alcatraz"
@@ -26,6 +26,20 @@
   "descricao": "Perereca-de-bromélia erguida: dorso alaranjado, flancos amarelados, focinho curto e truncado, olhos bronze e discos adesivos nas pontas dos dedos.",
   "inaturalist": "https://www.inaturalist.org/taxa/24449",
   "wikipedia": "http://en.wikipedia.org/wiki/Xenohyla_truncata"
+ },
+ "anfibios/perereca_de_capacete": {
+  "categoria": "anfibios",
+  "id": "perereca_de_capacete",
+  "especie": "Aparasphenodon pomba",
+  "nome": "Perereca-de-capacete",
+  "nome_en": "Pomba casque-headed frog",
+  "ameaca": "CR",
+  "tamanho_real_m": 0.055,
+  "tris": 740,
+  "kb": 54.6,
+  "descricao": "Perereca-de-capacete sentada: perereca parda e robusta de cabeça grande, achatada e coberta por um capacete ósseo de bordas salientes, focinho em bico de pato, dorso com manchas castanho-escuras, pernas barradas e discos largos nos dedos.",
+  "inaturalist": "https://www.inaturalist.org/taxa/1191110",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nyctimantis_pomba"
  },
  "anfibios/perereca_do_vulcao": {
   "categoria": "anfibios",
@@ -68,6 +82,20 @@
   "descricao": "Perereca erguida: dorso pardo, flancos e barriga amarelo-creme, cabeça larga e achatada, olhos bronze e discos nos dedos.",
   "inaturalist": "https://www.inaturalist.org/taxa/24097",
   "wikipedia": "http://en.wikipedia.org/wiki/Phyllodytes_gyrinaethes"
+ },
+ "anfibios/perereca_macaco_granulosa": {
+  "categoria": "anfibios",
+  "id": "perereca_macaco_granulosa",
+  "especie": "Agalychnis granulosa",
+  "nome": "Perereca-macaco-granulosa",
+  "nome_en": "Granular leaf frog",
+  "ameaca": "VU",
+  "tamanho_real_m": 0.045,
+  "tris": 744,
+  "kb": 52.5,
+  "descricao": "Perereca-macaco-granulosa empoleirada: perereca esguia de dorso verde-vivo salpicado de grânulos brancos, coxas, mãos e pés laranja (cores escondidas quando ela dobra as pernas), flanco laranja, olhos grandes de pupila vertical e membros longos e finos.",
+  "inaturalist": "https://www.inaturalist.org/taxa/24394",
+  "wikipedia": "http://en.wikipedia.org/wiki/Hylomantis_granulosa"
  },
  "anfibios/ra_das_pedras": {
   "categoria": "anfibios",
@@ -344,10 +372,24 @@
   "ameaca": "EN",
   "tamanho_real_m": 0.03,
   "tris": 648,
-  "kb": 47.9,
+  "kb": 47.8,
   "descricao": "Sapo-da-terra agachado: corpo atarracado e cabeça larga, pele cinza-parda coberta de verrugas claras e ocres, pernas curtas e grossas.",
   "inaturalist": "https://www.inaturalist.org/taxa/135129",
   "wikipedia": "http://en.wikipedia.org/wiki/Proceratophrys_moratoi"
+ },
+ "aves/aguia_cinzenta": {
+  "categoria": "aves",
+  "id": "aguia_cinzenta",
+  "especie": "Urubitinga coronata",
+  "nome": "Águia-cinzenta",
+  "nome_en": "Chaco eagle",
+  "ameaca": "EN",
+  "tamanho_real_m": 0.8,
+  "tris": 446,
+  "kb": 30.5,
+  "descricao": "Águia-cinzenta pousada num galho: águia grande toda cinza, de topete pontudo na nuca, asas longas de pontas mais escuras, cauda curta preta com uma faixa e a ponta brancas, coxas emplumadas e pés amarelos.",
+  "inaturalist": "https://www.inaturalist.org/taxa/201039",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chaco_eagle"
  },
  "aves/albatroz_de_nariz_amarelo": {
   "categoria": "aves",
@@ -531,6 +573,20 @@
   "inaturalist": "https://www.inaturalist.org/taxa/72901",
   "wikipedia": "https://en.wikipedia.org/wiki/Golden_parakeet"
  },
+ "aves/ararinha_azul": {
+  "categoria": "aves",
+  "id": "ararinha_azul",
+  "especie": "Cyanopsitta spixii",
+  "nome": "Ararinha-azul",
+  "nome_en": "Spix's macaw",
+  "ameaca": "CR",
+  "tamanho_real_m": 0.56,
+  "tris": 484,
+  "kb": 33.1,
+  "descricao": "Ararinha-azul pousada num galho: arara pequena e esguia toda azul, com a cabeça cinza-azulada mais clara, pele nua cinza-escura em volta do olho e na base do bico, bico preto curvo e cauda muito longa e pontuda.",
+  "inaturalist": "https://www.inaturalist.org/taxa/19343",
+  "wikipedia": "http://en.wikipedia.org/wiki/Spix's_macaw"
+ },
  "aves/atoba_de_pe_vermelho": {
   "categoria": "aves",
   "id": "atoba_de_pe_vermelho",
@@ -553,9 +609,9 @@
   "nome_en": "Grey tinamou",
   "ameaca": "VU",
   "tamanho_real_m": 0.46,
-  "tris": 582,
-  "kb": 43.0,
-  "descricao": "Azulona em pé no chão: inambu grande e arredondado, cinza-azulado finamente barrado de escuro, cauda quase invisível, pescoço com estrias brancas dos lados, garganta clara e pernas cinza-azuladas.",
+  "tris": 382,
+  "kb": 27.8,
+  "descricao": "Azulona em pé no chão: inambu grande e arredondado, todo cinza-azulado e liso, cauda quase invisível, pescoço com estrias brancas dos lados, garganta clara e pernas cinza-azuladas.",
   "inaturalist": "https://www.inaturalist.org/taxa/20685",
   "wikipedia": "http://en.wikipedia.org/wiki/Grey_tinamou"
  },
@@ -615,6 +671,20 @@
   "inaturalist": "https://www.inaturalist.org/taxa/1289556",
   "wikipedia": "https://en.wikipedia.org/wiki/Marsh_antwren"
  },
+ "aves/bicudo": {
+  "categoria": "aves",
+  "id": "bicudo",
+  "especie": "Sporophila maximiliani",
+  "nome": "Bicudo",
+  "nome_en": "Great-billed seed finch",
+  "ameaca": "CR",
+  "tamanho_real_m": 0.16,
+  "tris": 366,
+  "kb": 24.8,
+  "descricao": "Bicudo macho pousado num galho: passarinho robusto todo preto-lustroso, com o bico cônico enorme cor de marfim e um espelho branco pequeno na asa.",
+  "inaturalist": "https://www.inaturalist.org/taxa/367684",
+  "wikipedia": "https://en.wikipedia.org/wiki/Great-billed_seed_finch"
+ },
  "aves/caboclinho_de_barriga_preta": {
   "categoria": "aves",
   "id": "caboclinho_de_barriga_preta",
@@ -666,7 +736,7 @@
   "ameaca": "VU",
   "tamanho_real_m": 0.1,
   "tris": 426,
-  "kb": 29.4,
+  "kb": 29.3,
   "descricao": "Caboclinho-de-papo-escuro pousado num galhinho: macho com boné e costas cinza, papo preto bem marcado, peito e barriga castanho-canela, asas escuras com espelho branco e bico cônico escuro.",
   "inaturalist": "https://www.inaturalist.org/taxa/9497",
   "wikipedia": "https://en.wikipedia.org/wiki/Dark-throated_seedeater"
@@ -680,7 +750,7 @@
   "ameaca": "VU",
   "tamanho_real_m": 0.115,
   "tris": 656,
-  "kb": 48.0,
+  "kb": 47.9,
   "descricao": "Cantador-ocráceo pousado num galhinho: boné preto rajado de branco, sobrancelha branca, garganta e peito brancos estriados de preto, flancos ocráceos, costas pardas, asas pretas com pintas brancas e uropígio ruivo.",
   "inaturalist": "https://www.inaturalist.org/taxa/72938",
   "wikipedia": "http://en.wikipedia.org/wiki/Rondonia_warbling_antbird"
@@ -778,7 +848,7 @@
   "ameaca": "EN",
   "tamanho_real_m": 0.13,
   "tris": 418,
-  "kb": 29.5,
+  "kb": 29.4,
   "descricao": "Chupa-dente do Nordeste pousado baixo num galhinho: passarinho redondo de pernas longas com a cabeça inteira, a garganta e o peito ruivo-alaranjados, tufo branco atrás do olho, costas pardas e barriga branca.",
   "inaturalist": "https://www.inaturalist.org/taxa/558501",
   "wikipedia": "https://en.wikipedia.org/wiki/Ceará_gnateater"
@@ -820,7 +890,7 @@
   "ameaca": "VU",
   "tamanho_real_m": 0.16,
   "tris": 446,
-  "kb": 30.6,
+  "kb": 30.5,
   "descricao": "Cocoruta pousada num galho: guaracava cinza-oliva de topete curto, duas faixas brancas na asa escura, garganta cinza clara e barriga esbranquiçada.",
   "inaturalist": "https://www.inaturalist.org/taxa/16701",
   "wikipedia": "http://en.wikipedia.org/wiki/Noronha_elaenia"
@@ -852,6 +922,20 @@
   "descricao": "Corredor-crestudo de pé no chão: corpo pardo todo rajado, peito creme com estrias escuras, topete fino e alto quase preto, bochecha ruiva, bico claro e pernas longas.",
   "inaturalist": "https://www.inaturalist.org/taxa/11837",
   "wikipedia": "http://en.wikipedia.org/wiki/Lark-like_brushrunner"
+ },
+ "aves/crejoa": {
+  "categoria": "aves",
+  "id": "crejoa",
+  "especie": "Cotinga maculata",
+  "nome": "Crejoá",
+  "nome_en": "Banded cotinga",
+  "ameaca": "CR",
+  "tamanho_real_m": 0.2,
+  "tris": 502,
+  "kb": 35.2,
+  "descricao": "Crejoá macho pousado num galho: cotinga rechonchuda azul-cobalto brilhante, garganta e uma cinta no peito roxas, asas e cauda pretas com bordas azuis, cabeça pequena e bico curto preto.",
+  "inaturalist": "https://www.inaturalist.org/taxa/8911",
+  "wikipedia": "http://en.wikipedia.org/wiki/Banded_cotinga"
  },
  "aves/formigueiro_de_cabeca_negra": {
   "categoria": "aves",
@@ -973,8 +1057,8 @@
   "nome_en": "Harpy eagle",
   "ameaca": "VU",
   "tamanho_real_m": 1.0,
-  "tris": 498,
-  "kb": 34.4,
+  "tris": 554,
+  "kb": 36.9,
   "descricao": "Gavião-real (harpia) pousado num galho: cabeça cinza com crista dupla preta, faixa preta no peito, ventre branco, dorso e asas cinza-ardósia, coxas brancas, bico preto enorme em gancho e garras amarelas grossas.",
   "inaturalist": "https://www.inaturalist.org/taxa/5321",
   "wikipedia": "https://en.wikipedia.org/wiki/Harpy_eagle"
@@ -1002,7 +1086,7 @@
   "ameaca": "EN",
   "tamanho_real_m": 0.43,
   "tris": 426,
-  "kb": 29.8,
+  "kb": 29.7,
   "descricao": "Grazina-de-barriga-branca pousada no chão: toda marrom-chocolate com capuz e peito marrons bem definidos e só a barriga branca, bico preto curto e grosso e patas rosadas de dedos escuros.",
   "inaturalist": "https://www.inaturalist.org/taxa/4047",
   "wikipedia": "http://en.wikipedia.org/wiki/Atlantic_petrel"
@@ -1034,6 +1118,20 @@
   "descricao": "Ipecuá pousado ereto num galho: macho todo cinza-chumbo, um pouco mais claro embaixo, com bico preto forte de ponta em gancho e cauda média caída.",
   "inaturalist": "https://www.inaturalist.org/taxa/15852",
   "wikipedia": "http://en.wikipedia.org/wiki/Cinereous_antshrike"
+ },
+ "aves/jacamim_de_costas_escuras": {
+  "categoria": "aves",
+  "id": "jacamim_de_costas_escuras",
+  "especie": "Psophia obscura",
+  "nome": "Jacamim-de-costas-escuras",
+  "nome_en": "Dark-winged trumpeter",
+  "ameaca": "CR",
+  "tamanho_real_m": 0.5,
+  "tris": 370,
+  "kb": 25.1,
+  "descricao": "Jacamim-de-costas-escuras em pé no chão: ave corcunda e redonda toda preta, de costas pardo-escuras, pescoço comprido curvado, cabeça pequena de bico curto e claro, pernas compridas e cauda curta escondida.",
+  "inaturalist": "https://www.inaturalist.org/taxa/495999",
+  "wikipedia": "https://pt.wikipedia.org/wiki/Jacamim-de-costas-escuras"
  },
  "aves/jacu_de_barriga_castanha": {
   "categoria": "aves",
@@ -1090,6 +1188,20 @@
   "descricao": "Jacupiranga em pé no chão: jacu de coroa e topete brancos, pescoço e partes de baixo castanho-avermelhados, asas e cauda longa cinza-oliva escuras, barbela vermelha e pernas rosadas.",
   "inaturalist": "https://www.inaturalist.org/taxa/2063",
   "wikipedia": "http://en.wikipedia.org/wiki/White-crested_guan"
+ },
+ "aves/jacutinga": {
+  "categoria": "aves",
+  "id": "jacutinga",
+  "especie": "Aburria jacutinga",
+  "nome": "Jacutinga",
+  "nome_en": "Black-fronted piping guan",
+  "ameaca": "EN",
+  "tamanho_real_m": 0.72,
+  "tris": 450,
+  "kb": 31.0,
+  "descricao": "Jacutinga em pé no chão: cracídeo preto-lustroso de topete branco arrepiado, grande mancha branca na asa, face nua branco-azulada, barbela vermelha e azul pendurada na garganta e pernas vermelhas.",
+  "inaturalist": "https://www.inaturalist.org/taxa/2109",
+  "wikipedia": "http://en.wikipedia.org/wiki/Black-fronted_piping_guan"
  },
  "aves/jandaia_amarela": {
   "categoria": "aves",
@@ -1310,7 +1422,7 @@
   "ameaca": "VU",
   "tamanho_real_m": 0.35,
   "tris": 556,
-  "kb": 42.1,
+  "kb": 42.0,
   "descricao": "Papagaio-de-peito-roxo pousado num galho: corpo verde com o peito cor de vinho escamado, testa vermelha, nuca azulada, bico vermelho, espelho vermelho na asa e cauda curta de ponta verde-amarelada.",
   "inaturalist": "https://www.inaturalist.org/taxa/18986",
   "wikipedia": "https://en.wikipedia.org/wiki/Vinaceous-breasted_amazon"
@@ -1566,6 +1678,20 @@
   "descricao": "Socó-boi-escuro em pé: garça robusta cinza-ardósia finamente barrada de ocre, boné preto, pescoço grosso com listra branca na frente, bico longo em adaga e pernas esverdeadas.",
   "inaturalist": "https://www.inaturalist.org/taxa/5050",
   "wikipedia": "http://en.wikipedia.org/wiki/Fasciated_tiger_heron"
+ },
+ "aves/soldadinho_do_araripe": {
+  "categoria": "aves",
+  "id": "soldadinho_do_araripe",
+  "especie": "Antilophia bokermanni",
+  "nome": "Soldadinho-do-araripe",
+  "nome_en": "Araripe manakin",
+  "ameaca": "CR",
+  "tamanho_real_m": 0.15,
+  "tris": 408,
+  "kb": 27.8,
+  "descricao": "Soldadinho-do-araripe macho pousado num galho: corpo todo branco, asas e cauda pretas e um topete vermelho que se projeta da testa sobre o bico e continua como capa vermelha pela nuca até o meio das costas.",
+  "inaturalist": "https://www.inaturalist.org/taxa/1584203",
+  "wikipedia": "https://en.wikipedia.org/wiki/Araripe_manakin"
  },
  "aves/tesourao_grande": {
   "categoria": "aves",
@@ -2079,11 +2205,25 @@
   "nome_en": "Olive snail",
   "ameaca": "CR",
   "tamanho_real_m": 0.06,
-  "tris": 282,
-  "kb": 21.4,
-  "descricao": "Caramujo da família das olivas deitado na areia: concha alongada e lisa em forma de azeitona, cinza-oliva com riscos pardos, espira curta e pontuda e abertura longa e estreita.",
+  "tris": 400,
+  "kb": 28.2,
+  "descricao": "Caramujo da família das olivas rastejando na areia: pé largo e claro saindo da concha, sifão erguido para a frente, concha alongada e lisa em forma de azeitona, cinza-oliva com riscos pardos, espira curta e pontuda e abertura longa e estreita.",
   "inaturalist": "https://www.inaturalist.org/taxa/415089",
   "wikipedia": "https://en.wikipedia.org/wiki/Olivancillaria_contortuplicata"
+ },
+ "invertebrados/caranguejeira_azul": {
+  "categoria": "invertebrados",
+  "id": "caranguejeira_azul",
+  "especie": "Pterinopelma sazimai",
+  "nome": "Caranguejeira-azul",
+  "nome_en": "Brazilian blue tarantula",
+  "ameaca": "VU",
+  "tamanho_real_m": 0.13,
+  "tris": 532,
+  "kb": 30.5,
+  "descricao": "Caranguejeira-azul em pé: aranha grande e peluda com as pernas grossas e a carapaça azul-metálicas, abdome oval escuro e arroxeado, quatro pares de pernas arqueadas com os joelhos altos, palpos curtos e quelíceras pretas.",
+  "inaturalist": "https://www.inaturalist.org/taxa/1474338",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lasiocyano"
  },
  "invertebrados/caranguejo_amarelo": {
   "categoria": "invertebrados",
@@ -2122,7 +2262,7 @@
   "ameaca": "VU",
   "tamanho_real_m": 0.5,
   "tris": 474,
-  "kb": 35.2,
+  "kb": 35.1,
   "descricao": "Coral-cérebro-da-bahia: colônia maciça em cúpula, creme-acinzentada, coberta de cálices poligonais marcados por sulcos marrom-esverdeados.",
   "inaturalist": "https://www.inaturalist.org/taxa/106247",
   "wikipedia": null
@@ -2276,7 +2416,7 @@
   "ameaca": "VU",
   "tamanho_real_m": 0.2,
   "tris": 228,
-  "kb": 16.3,
+  "kb": 16.2,
   "descricao": "Estrela-do-mar deitada em forma de cometa: disco minúsculo e cinco braços longos e cilíndricos, um bem maior que os outros, pardo-acinzentada.",
   "inaturalist": "https://www.inaturalist.org/taxa/319355",
   "wikipedia": "http://en.wikipedia.org/wiki/Linckia_guildingi"
@@ -2443,8 +2583,8 @@
   "nome_en": "Leatherleaf slug",
   "ameaca": "EN",
   "tamanho_real_m": 0.1,
-  "tris": 332,
-  "kb": 24.3,
+  "tris": 348,
+  "kb": 25.2,
   "descricao": "Lesma veronicelídea rastejando: corpo achatado e oval inteiramente coberto pelo manto marrom-avermelhado, com linha clara no meio do dorso, pintas escuras e dois tentáculos curtos.",
   "inaturalist": "https://www.inaturalist.org/taxa/1201451",
   "wikipedia": null
@@ -2715,6 +2855,20 @@
   "inaturalist": "https://www.inaturalist.org/taxa/1140381",
   "wikipedia": "https://en.wikipedia.org/wiki/Atta_robusta"
  },
+ "invertebrados/urucu_nordestina": {
+  "categoria": "invertebrados",
+  "id": "urucu_nordestina",
+  "especie": "Melipona scutellaris",
+  "nome": "Uruçu-nordestina",
+  "nome_en": "Uruçu stingless bee",
+  "ameaca": "EN",
+  "tamanho_real_m": 0.012,
+  "tris": 504,
+  "kb": 30.8,
+  "descricao": "Uruçu-nordestina em pé: abelha sem ferrão robusta, cabeça e olhos pretos, tórax peludo ferrugem, abdome escuro com faixas amarelas, asas claras dobradas por cima do corpo e pernas traseiras largas de carregar pólen.",
+  "inaturalist": "https://www.inaturalist.org/taxa/834297",
+  "wikipedia": "https://en.wikipedia.org/wiki/Melipona_scutellaris"
+ },
  "invertebrados/vieira_ziczac": {
   "categoria": "invertebrados",
   "id": "vieira_ziczac",
@@ -2906,7 +3060,7 @@
   "ameaca": "CR",
   "tamanho_real_m": 1.0,
   "tris": 410,
-  "kb": 26.9,
+  "kb": 26.8,
   "descricao": "Caiarara de pé nas quatro patas: macaco-prego esguio de membros longos, ombros e braços cinza-prateados, dorso e pernas castanhos, boné escuro estreito em V no alto da cabeça clara e cauda com a ponta enrolada.",
   "inaturalist": "https://www.inaturalist.org/taxa/74155",
   "wikipedia": "http://en.wikipedia.org/wiki/Kaapori_capuchin"
@@ -3078,6 +3232,20 @@
   "descricao": "Gato-maracajá em pé: gato pequeno fulvo com rosetas grandes abertas, olhos enormes, cabeça curta e cauda muito longa e anelada.",
   "inaturalist": "https://www.inaturalist.org/taxa/41988",
   "wikipedia": "https://en.wikipedia.org/wiki/Margay"
+ },
+ "mamiferos/gato_mourisco": {
+  "categoria": "mamiferos",
+  "id": "gato_mourisco",
+  "especie": "Puma yagouaroundi",
+  "nome": "Gato-mourisco",
+  "nome_en": "Jaguarundi",
+  "ameaca": "VU",
+  "tamanho_real_m": 1.2,
+  "tris": 502,
+  "kb": 29.5,
+  "descricao": "Gato-mourisco andando: felino de corpo comprido e baixo como o de uma lontra, pernas curtas, cabeça pequena e achatada de orelhas curtas e redondas, cauda muito longa e pelagem cinza-escura uniforme, sem pintas.",
+  "inaturalist": "https://www.inaturalist.org/taxa/197781",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jaguarundi"
  },
  "mamiferos/gato_palheiro": {
   "categoria": "mamiferos",
@@ -3382,7 +3550,7 @@
   "ameaca": "EN",
   "tamanho_real_m": 0.65,
   "tris": 408,
-  "kb": 25.6,
+  "kb": 25.5,
   "descricao": "Mico-leão-preto de pé nas quatro patas: todo preto com juba cheia em volta do rosto, garupa e coxas laranja-douradas e cauda longa caída.",
   "inaturalist": "https://www.inaturalist.org/taxa/43395",
   "wikipedia": "http://en.wikipedia.org/wiki/Black_lion_tamarin"
@@ -3592,7 +3760,7 @@
   "ameaca": "CR",
   "tamanho_real_m": 0.25,
   "tris": 440,
-  "kb": 29.8,
+  "kb": 29.7,
   "descricao": "Preá (Cavia fulgida) em pé: preá pequeno e roliço sem cauda, pelagem alaranjada-ferrugínea brilhante, ventre claro, orelhas curtas e redondas e patas curtinhas.",
   "inaturalist": "https://www.inaturalist.org/taxa/43814",
   "wikipedia": "http://en.wikipedia.org/wiki/Shiny_guinea_pig"
@@ -3662,7 +3830,7 @@
   "ameaca": "EN",
   "tamanho_real_m": 0.2,
   "tris": 452,
-  "kb": 28.9,
+  "kb": 28.8,
   "descricao": "Rato-da-árvore (Oligoryzomys rupestris) em pé: ratinho-do-arroz minúsculo dos campos rupestres, dorso pardo-amarelado, flancos ocre, ventre esbranquiçado, patas traseiras compridas e cauda finíssima bem mais longa que o corpo.",
   "inaturalist": "https://www.inaturalist.org/taxa/74811",
   "wikipedia": "http://en.wikipedia.org/wiki/Oligoryzomys_rupestris"
@@ -3676,7 +3844,7 @@
   "ameaca": "EN",
   "tamanho_real_m": 0.55,
   "tris": 480,
-  "kb": 31.1,
+  "kb": 31.0,
   "descricao": "Rato-da-árvore (Phyllomys thomasi) em pé: rato-de-espinho arborícola grande, marrom-grisalho com pelos-espinho no dorso, ventre amarelado, orelhas pequenas e cauda longa peluda escurecendo na ponta.",
   "inaturalist": "https://www.inaturalist.org/taxa/74885",
   "wikipedia": "http://en.wikipedia.org/wiki/Giant_Atlantic_tree-rat"
@@ -4068,7 +4236,7 @@
   "ameaca": "VU",
   "tamanho_real_m": 2.8,
   "tris": 510,
-  "kb": 32.2,
+  "kb": 32.1,
   "descricao": "Agulhão-branco nadando: marlin menor de dorso azul-escuro e flancos branco-prateados, bico fino, primeira dorsal de ponta arredondada com pintas escuras, anal também arredondada e cauda em meia-lua.",
   "inaturalist": "https://www.inaturalist.org/taxa/187571",
   "wikipedia": "http://en.wikipedia.org/wiki/White_marlin"
@@ -4124,7 +4292,7 @@
   "ameaca": "CR",
   "tamanho_real_m": 3.0,
   "tris": 560,
-  "kb": 37.1,
+  "kb": 37.0,
   "descricao": "Atum-azul nadando: corpo fusiforme roliço de dorso azul-marinho e flancos e ventre prateados, duas dorsais, pínulas amarelas até a cauda, peitorais curtas e cauda em meia-lua rígida.",
   "inaturalist": "https://www.inaturalist.org/taxa/114126",
   "wikipedia": "http://en.wikipedia.org/wiki/Atlantic_bluefin_tuna"
@@ -4180,7 +4348,7 @@
   "ameaca": "VU",
   "tamanho_real_m": 0.06,
   "tris": 332,
-  "kb": 19.1,
+  "kb": 19.0,
   "descricao": "Bagrinho-de-caverna (Ituglanis ramiroi) nadando: bagrinho cavernícola alongado branco-rosado sem pigmento, olhos quase ausentes, barbilhões finos no focinho e cauda truncada.",
   "inaturalist": "https://www.inaturalist.org/taxa/621695",
   "wikipedia": null
@@ -4311,6 +4479,20 @@
   "inaturalist": "https://www.inaturalist.org/taxa/96766",
   "wikipedia": "http://en.wikipedia.org/wiki/Night_shark"
  },
+ "peixes/cacao_quati": {
+  "categoria": "peixes",
+  "id": "cacao_quati",
+  "especie": "Isogomphodon oxyrhynchus",
+  "nome": "Cação-quati",
+  "nome_en": "Daggernose shark",
+  "ameaca": "CR",
+  "tamanho_real_m": 1.5,
+  "tris": 368,
+  "kb": 23.6,
+  "descricao": "Cação-quati nadando: cação cinza-pardo de focinho muito comprido, achatado e pontudo como uma espátula, olhos pequenos, peitorais largas em forma de remo e primeira dorsal recuada sobre o fim das peitorais.",
+  "inaturalist": "https://www.inaturalist.org/taxa/1488180",
+  "wikipedia": "https://en.wikipedia.org/wiki/Daggernose_shark"
+ },
  "peixes/cacao_viola": {
   "categoria": "peixes",
   "id": "cacao_viola",
@@ -4334,7 +4516,7 @@
   "ameaca": "CR",
   "tamanho_real_m": 1.5,
   "tris": 436,
-  "kb": 26.4,
+  "kb": 26.3,
   "descricao": "Cambeva nadando: tubarão-martelo pequeno de corpo dourado-amarelado, cefalofólio largo em malho com entalhe no meio e pontas recurvadas para trás, olhos pequenos nas pontas.",
   "inaturalist": "https://www.inaturalist.org/taxa/112961",
   "wikipedia": "http://en.wikipedia.org/wiki/Smalleye_hammerhead"
@@ -4460,7 +4642,7 @@
   "ameaca": "VU",
   "tamanho_real_m": 1.2,
   "tris": 680,
-  "kb": 47.3,
+  "kb": 47.2,
   "descricao": "Cherne-verdadeiro nadando: garoupa de corpo alto marrom-escuro quase preto salpicado de pintas brancas em fileiras, dorsal espinhosa alta, pélvicas pretas e cauda clara arredondada.",
   "inaturalist": "https://www.inaturalist.org/taxa/103163",
   "wikipedia": "http://en.wikipedia.org/wiki/Snowy_grouper"
@@ -4516,7 +4698,7 @@
   "ameaca": "EN",
   "tamanho_real_m": 2.3,
   "tris": 484,
-  "kb": 31.3,
+  "kb": 31.2,
   "descricao": "Garoupa-carvão nadando: garoupa enorme de corpo alto cinza-carvão quase preto, cabeça grande, segundo espinho da dorsal bem mais alto que os outros e cauda truncada.",
   "inaturalist": "https://www.inaturalist.org/taxa/103161",
   "wikipedia": "http://en.wikipedia.org/wiki/Hyporthodus_nigritus"
@@ -4544,7 +4726,7 @@
   "ameaca": "VU",
   "tamanho_real_m": 1.9,
   "tris": 424,
-  "kb": 24.8,
+  "kb": 24.7,
   "descricao": "Gurijuba nadando: bagre marinho grande cinza-azulado de ventre claro, cabeça larga com escudo ósseo escuro na nuca, espinho forte na dorsal, adiposa grande, barbilhões curtos e cauda forcada.",
   "inaturalist": "https://www.inaturalist.org/taxa/112303",
   "wikipedia": "http://en.wikipedia.org/wiki/Sciades_parkeri"
@@ -4628,7 +4810,7 @@
   "ameaca": "VU",
   "tamanho_real_m": 1.0,
   "tris": 404,
-  "kb": 24.6,
+  "kb": 24.5,
   "descricao": "Pargo-verdadeiro nadando: corpo vermelho-rosado de perfil pontudo, ventre rosa-claro, olho vermelho, peitorais longas e cauda levemente forcada.",
   "inaturalist": "https://www.inaturalist.org/taxa/124316",
   "wikipedia": "http://en.wikipedia.org/wiki/Northern_red_snapper"
@@ -4712,7 +4894,7 @@
   "ameaca": "VU",
   "tamanho_real_m": 0.45,
   "tris": 760,
-  "kb": 53.1,
+  "kb": 53.0,
   "descricao": "Peixe-papagaio-cinza (Sparisoma axillare) nadando: corpo cinza-esverdeado claro de escamas marcadas, bico claro, mancha escura na axila da peitoral com base amarela e cauda em meia-lua.",
   "inaturalist": "https://www.inaturalist.org/taxa/112859",
   "wikipedia": null
@@ -4866,7 +5048,7 @@
   "ameaca": "VU",
   "tamanho_real_m": 1.0,
   "tris": 304,
-  "kb": 21.3,
+  "kb": 21.2,
   "descricao": "Raia-elétrica pousada no fundo: disco redondo e grosso bege-acinzentado com manchas pardas grandes, cauda curta e carnuda com duas dorsais e nadadeira caudal grande.",
   "inaturalist": "https://www.inaturalist.org/taxa/607543",
   "wikipedia": "https://en.wikipedia.org/wiki/Argentine_torpedo"
@@ -4880,7 +5062,7 @@
   "ameaca": "EN",
   "tamanho_real_m": 0.6,
   "tris": 460,
-  "kb": 34.4,
+  "kb": 34.3,
   "descricao": "Raia-emplastro pousada no fundo: raia pequena de focinho pontudo e disco em losango pardo salpicado de pintas escuras e algumas claras, com cauda grossa e duas dorsais pequenas na ponta.",
   "inaturalist": "https://www.inaturalist.org/taxa/113559",
   "wikipedia": "http://en.wikipedia.org/wiki/Bignose_fanskate"
@@ -4894,7 +5076,7 @@
   "ameaca": "VU",
   "tamanho_real_m": 3.7,
   "tris": 274,
-  "kb": 17.8,
+  "kb": 17.7,
   "descricao": "Raia-jamanta (manta-chilena) planando: asas muito largas e falcadas, dorso cinza-oliva com ventre branco, lobos cefálicos e cauda curta sem ferrão.",
   "inaturalist": "https://www.inaturalist.org/taxa/105926",
   "wikipedia": "http://en.wikipedia.org/wiki/Chilean_devil_ray"
@@ -5403,6 +5585,20 @@
   "inaturalist": "https://www.inaturalist.org/taxa/607505",
   "wikipedia": "https://en.wikipedia.org/wiki/Pseudobatos_lentiginosus"
  },
+ "repteis/cagado_de_hogei": {
+  "categoria": "repteis",
+  "id": "cagado_de_hogei",
+  "especie": "Mesoclemmys hogei",
+  "nome": "Cágado-de-hogei",
+  "nome_en": "Hoge's side-necked turtle",
+  "ameaca": "CR",
+  "tamanho_real_m": 0.35,
+  "tris": 400,
+  "kb": 26.9,
+  "descricao": "Cágado-de-hogei andando no chão: cágado de rio com carapaça oval, baixa e lisa cinza-escura, cabeça larga e achatada com dois barbilhões no queixo, pescoço grosso esticado e patas curtas com unhas claras.",
+  "inaturalist": "https://www.inaturalist.org/taxa/1366915",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hoge's_side-necked_turtle"
+ },
  "repteis/calango_amathites": {
   "categoria": "repteis",
   "id": "calango_amathites",
@@ -5538,7 +5734,7 @@
   "ameaca": "VU",
   "tamanho_real_m": 0.2,
   "tris": 334,
-  "kb": 19.6,
+  "kb": 19.5,
   "descricao": "Cobra-cega-de-pernambuco em S: corpo cilíndrico preto-acastanhado brilhante da mesma grossura até as pontas, cabeça arredondada com olhos minúsculos e cauda curtíssima com espinho.",
   "inaturalist": "https://www.inaturalist.org/taxa/508596",
   "wikipedia": "https://en.wikipedia.org/wiki/Pernambuco_worm_snake"
@@ -5958,7 +6154,7 @@
   "ameaca": "VU",
   "tamanho_real_m": 0.15,
   "tris": 534,
-  "kb": 37.3,
+  "kb": 37.2,
   "descricao": "Lagartixa-das-dunas (Liolaemus occipitalis) rente à areia: lagartixa pequena cor de areia com pares de manchinhas escuras de borda branca no dorso, cabeça curta e cauda afinando.",
   "inaturalist": "https://www.inaturalist.org/taxa/39160",
   "wikipedia": "http://en.wikipedia.org/wiki/Liolaemus_occipitalis"
@@ -5972,7 +6168,7 @@
   "ameaca": "VU",
   "tamanho_real_m": 0.2,
   "tris": 578,
-  "kb": 41.1,
+  "kb": 41.0,
   "descricao": "Lagartixa-pintada rente ao chão: lagarto esguio de focinho pontudo, dorso quase preto com fileiras de pintas brancas, listras claras finas e cauda longa cinza-esverdeada.",
   "inaturalist": "https://www.inaturalist.org/taxa/318658",
   "wikipedia": "https://en.wikipedia.org/wiki/Contomastix_vacariensis"
@@ -6032,6 +6228,20 @@
   "descricao": "Parelheira (Philodryas livida) em S com a cabeça levantada: cobra longa e esguia cinza-oliva com as escamas orladas de escuro formando uma rede e cabeça esverdeada.",
   "inaturalist": "https://www.inaturalist.org/taxa/29102",
   "wikipedia": "https://en.wikipedia.org/wiki/Philodryas_livida"
+ },
+ "repteis/tartaruga_cabecuda": {
+  "categoria": "repteis",
+  "id": "tartaruga_cabecuda",
+  "especie": "Caretta caretta",
+  "nome": "Tartaruga-cabeçuda",
+  "nome_en": "Loggerhead sea turtle",
+  "ameaca": "EN",
+  "tamanho_real_m": 1.1,
+  "tris": 414,
+  "kb": 29.9,
+  "descricao": "Tartaruga-cabeçuda nadando: tartaruga marinha de cabeça muito grande e larga com placas escuras, carapaça castanho-avermelhada em forma de coração com cinco pares de escudos laterais, nadadeiras amarelo-amarronzadas de borda escura e plastrão creme.",
+  "inaturalist": "https://www.inaturalist.org/taxa/39665",
+  "wikipedia": "http://en.wikipedia.org/wiki/Loggerhead_sea_turtle"
  },
  "repteis/tartaruga_de_couro": {
   "categoria": "repteis",

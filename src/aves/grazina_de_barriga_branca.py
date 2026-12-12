@@ -17,9 +17,9 @@ def construir():
     G = M.tubinare_pousado(0.43, 'marrom_medio', ventre='branco', ventre_desl=0.3,
                            pernas=dict(cor='pele_rosa'))
     for a in (-90, -50, -20):
-        M.mancha_corpo(G, a, 0.3, (0.55, 0.45, 0.2), 'marrom_medio')  # peito marrom (capuz até o peito)
+        M.mancha_corpo(G, a, 0.3, (0.55, 0.45, 0.07), 'marrom_medio', k=1.0)  # peito marrom (capuz até o peito)
     for s in (0.0, -0.2):
-        M.mancha_corpo(G, -50, s, (0.5, 0.5, 0.22), 'branco')                # barriga branca
+        M.mancha_corpo(G, -50, s, (0.5, 0.5, 0.07), 'branco', k=1.0)                # barriga branca
 
 
 L.principal(__file__, construir)

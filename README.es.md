@@ -4,15 +4,15 @@
 
 **[Descarga gratuita](https://kkyqr.itch.io/threatened-brazilian-fauna-low-poly-kit)** (donación opcional)
 
-**Threatened Brazilian Fauna Low Poly Kit** (Kit Fauna Ameaçada Low Poly) es un paquete gratuito y de dominio público (CC0 1.0) con **435 modelos 3D low poly en glTF/GLB de animales brasileños amenazados de extinción**: jaguar, tití león dorado, oso hormiguero gigante, guacamayo de Lear, águila harpía, tortuga laúd, mero guasa, tiburones, rayas, mariposas, corales y muchos más. Las especies y las categorías de amenaza (CR, EN, VU) vienen del Libro Rojo de la Fauna Brasileña Amenazada de Extinción (ICMBio, 2018).
+**Threatened Brazilian Fauna Low Poly Kit** (Kit Fauna Ameaçada Low Poly) es un paquete gratuito y de dominio público (CC0 1.0) con **450 modelos 3D low poly en glTF/GLB de animales brasileños amenazados de extinción**: jaguar, tití león dorado, oso hormiguero gigante, guacamayo de Lear, guacamayito azul, águila harpía, tortuga laúd, mero guasa, tiburones, rayas, mariposas, corales y muchos más. Las especies y las categorías de amenaza (CR, EN, VU) vienen del Libro Rojo de la Fauna Brasileña Amenazada de Extinción (ICMBio, 2018).
 
 ## Qué incluye
 
-- **Mamíferos (93):** jaguar, puma, aguará guazú, nutria gigante, tapir, oso hormiguero gigante, armadillo gigante, tití león dorado, delfín rosado, ballena azul, manatí.
-- **Aves (100):** guacamayo de Lear, águila harpía, guacamayo dorado, paujil, cardenal amarillo, pato serrucho, albatros.
-- **Reptiles (49)** y **anfibios (25):** tortugas marinas, yararás, boas, lagartijas; ranas y sapitos.
-- **Peces (98):** mero guasa, tiburón ballena, tiburón blanco, tiburones martillo, mantas, pez sierra, atún rojo, caballito de mar.
-- **Invertebrados (70):** mariposas, libélulas, cangrejos, corales, estrellas de mar, erizos, escarabajos y caracoles.
+- **Mamíferos (94):** jaguar, puma, yaguarundí, aguará guazú, nutria gigante, tapir, oso hormiguero gigante, armadillo gigante, tití león dorado, delfín rosado, ballena azul, manatí.
+- **Aves (107):** guacamayo de Lear, guacamayito azul, águila harpía, águila coronada, guacamayo dorado, paujil, cardenal amarillo, pato serrucho, albatros.
+- **Reptiles (51)** y **anfibios (27):** tortugas marinas, tortuga de río, yararás, boas, lagartijas; ranas y sapitos.
+- **Peces (99):** mero guasa, tiburón ballena, tiburón blanco, tiburones martillo, mantas, pez sierra, atún rojo, caballito de mar.
+- **Invertebrados (72):** mariposas, libélulas, abeja sin aguijón, tarántula azul, cangrejos, corales, estrellas de mar, erizos, escarabajos y caracoles.
 
 ## Datos técnicos
 

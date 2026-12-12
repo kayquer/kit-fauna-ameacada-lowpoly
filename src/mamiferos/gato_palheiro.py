@@ -22,8 +22,8 @@ def construir():
         for i in range(5):
             f = 0.2 + i * 0.14
             for da in (0, 30 * sx):
-                pos, rot = M.na_pele(info, f, a0 + da, 0.99)
-                L.mancha(pos, (0.04, 0.014, 0.01), 'ferrugem', rot=rot)
+                pos, rot = M.na_pele(info, f, a0 + da, 0.9)
+                L.mancha(pos, (0.055, 0.022, 0.02), 'ferrugem', rot=rot)
     M.cauda_anelada(M.base_cauda(info), 0.32, 0.045, 'mamiferos_gerais_colocolo', 'ferrugem', n=5, ang=60,
                     curva=-5, afina=0.85, ponta='preto')
 

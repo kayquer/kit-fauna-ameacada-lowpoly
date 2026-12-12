@@ -17,9 +17,9 @@ def construir():
     G = M.tubinare_pousado(0.37, 'grafite', cabeca='cinza', ventre='branco')
     M.mancha_cabeca(G, 0, -50, (0.6, 0.6, 0.14), 'cinza_claro', par=False)   # garganta clara
     for s in (0.05, -0.15):
-        M.mancha_corpo(G, -48, s, (0.5, 0.5, 0.22), 'branco')                # barriga branca
+        M.mancha_corpo(G, -48, s, (0.5, 0.5, 0.07), 'branco', k=1.0)                # barriga branca
     for s, a in ((0.3, -60), (0.22, -35), (0.35, -85), (0.15, -70)):
-        M.mancha_corpo(G, a, s, (0.18, 0.14, 0.08), 'cinza')                 # peito mosqueado
+        M.mancha_corpo(G, a, s, (0.18, 0.14, 0.05), 'cinza', k=1.0)                 # peito mosqueado
 
 
 L.principal(__file__, construir)

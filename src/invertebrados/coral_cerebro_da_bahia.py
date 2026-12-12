@@ -28,9 +28,9 @@ def construir():
         rr = math.sqrt(1 - zz * zz)
         th = ga * k
         nx, ny = rr * math.cos(th), rr * math.sin(th)
-        p = (nx * 0.505, ny * 0.505, 0.06 + zz * 0.505 * alt)
+        p = (nx * 0.485, ny * 0.485, 0.06 + zz * 0.485 * alt)   # um pouco para dentro: a cúpula é facetada
         incl = math.degrees(math.acos(max(-1, min(1, zz))))
-        L.mancha(p, (0.05, 0.05, 0.012), 'invertebrados_coral_verde',
+        L.mancha(p, (0.05, 0.05, 0.02), 'invertebrados_coral_verde',
                  rot=(0, incl, math.degrees(th)))
 
 

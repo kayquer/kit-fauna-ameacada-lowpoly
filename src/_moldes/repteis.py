@@ -22,6 +22,12 @@ L.PALETA.update({
     'repteis_oliva_pele': '#8d8a72',
     'repteis_couro': '#2a2f38',           # tartaruga-de-couro, preto-azulado
     'repteis_plastrao': '#efe0aa',
+    'repteis_cabecuda': '#a0582c',        # carapaça castanho-avermelhada da tartaruga-cabeçuda
+    'repteis_cabecuda_escudo': '#7c4220',
+    'repteis_pele_cabecuda': '#c8965a',   # pele amarelo-amarronzada da cabeçuda
+    # cágados de água doce
+    'repteis_cagado': '#4a4436',          # carapaça escura do cágado-de-hogei
+    'repteis_cagado_pele': '#6e6a5a',
     # serpentes
     'repteis_jararaca': '#8d7a5c',
     'repteis_jararaca_escuro': '#3e3026',

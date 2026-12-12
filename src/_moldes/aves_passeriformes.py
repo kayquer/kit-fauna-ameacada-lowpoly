@@ -34,6 +34,9 @@ L.PALETA.update({
     'aves_passeriformes_bico_rosado': '#d99a86',
     'aves_passeriformes_bico_cinza': '#7d8792',
     'aves_passeriformes_olho_claro': '#f1e7a8',
+    'aves_passeriformes_azul_crejoa': '#2a6fd0',     # azul-cobalto brilhante do crejoá
+    'aves_passeriformes_roxo_crejoa': '#6b2a7a',     # garganta e cinta roxas do crejoá
+    'aves_passeriformes_bico_marfim': '#efe4c4',     # bico enorme do bicudo
 })
 
 
