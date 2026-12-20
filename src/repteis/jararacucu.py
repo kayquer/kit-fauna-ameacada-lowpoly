@@ -9,7 +9,7 @@ from _moldes import repteis as M  # noqa: E402
 ESPECIE = 'Bothrops jararacussu'
 NOME = 'Jararacuçu'
 NOME_EN = 'Jararacussu'
-CATEGORIA = 'EN'
+CATEGORIA = 'LC'
 TAMANHO_REAL = 1.8
 
 

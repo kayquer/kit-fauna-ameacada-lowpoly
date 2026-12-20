@@ -9,7 +9,7 @@ from _moldes import invertebrados as M  # noqa: E402
 ESPECIE = 'Epipotoneura nehalennia'
 NOME = 'Libélula'
 NOME_EN = 'Nehalennia threadtail'
-CATEGORIA = 'CR'
+CATEGORIA = 'DD'
 TAMANHO_REAL = 0.035
 
 

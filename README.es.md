@@ -2,9 +2,11 @@
 
 🇬🇧 [English](README.md) · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 **Español**
 
+[Laboratorio 3D](playground/README.md) · [GLB animados](animated/) · [Revisión de categorías de amenaza](playground/AUDITORIA.md)
+
 **[Descarga gratuita](https://kkyqr.itch.io/threatened-brazilian-fauna-low-poly-kit)** (donación opcional)
 
-**Threatened Brazilian Fauna Low Poly Kit** (Kit Fauna Ameaçada Low Poly) es un paquete gratuito y de dominio público (CC0 1.0) con **450 modelos 3D low poly en glTF/GLB de animales brasileños amenazados de extinción**: jaguar, tití león dorado, oso hormiguero gigante, guacamayo de Lear, guacamayito azul, águila harpía, tortuga laúd, mero guasa, tiburones, rayas, mariposas, corales y muchos más. Las especies y las categorías de amenaza (CR, EN, VU) vienen del Libro Rojo de la Fauna Brasileña Amenazada de Extinción (ICMBio, 2018).
+**Threatened Brazilian Fauna Low Poly Kit** (Kit Fauna Ameaçada Low Poly) es un paquete gratuito y de dominio público (CC0 1.0) con **450 modelos 3D low poly en glTF/GLB de fauna brasileña**: jaguar, tití león dorado, oso hormiguero gigante, guacamayo de Lear, guacamayito azul, águila harpía, tortuga laúd, mero guasa, tiburones, rayas, mariposas, corales y muchos más. La colección reúne 440 especies amenazadas (CR, EN y VU) y diez modelos complementarios (siete LC y tres DD). Las categorías de conservación proceden del Libro Rojo de la Fauna Brasileña Amenazada de Extinción (ICMBio, 2018).
 
 ## Qué incluye
 

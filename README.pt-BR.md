@@ -2,6 +2,8 @@
 
 🇬🇧 [English](README.md) · 🇧🇷 Português · 🇪🇸 [Español](README.es.md)
 
+[Laboratório 3D](playground/README.md) · [GLBs animados](animated/) · [Revisão das categorias de ameaça](playground/AUDITORIA.md)
+
 ![Modelos 3D low poly de animais brasileiros ameaçados lado a lado: mamíferos, aves, répteis, anfíbios, peixes e invertebrados](previews/capa.jpg)
 
 https://github.com/user-attachments/assets/09a2b2c0-b5d0-4dfd-9f4f-5aad028fc7c8
@@ -9,9 +11,9 @@ https://github.com/user-attachments/assets/09a2b2c0-b5d0-4dfd-9f4f-5aad028fc7c8
 ▶️ **[Assista ao vídeo no YouTube](https://www.youtube.com/watch?v=-u2Lek6Usvs)** · **[Baixe no itch.io](https://kkyqr.itch.io/threatened-brazilian-fauna-low-poly-kit)** (grátis, doação opcional)
 
 > **Resposta curta:** o Kit Fauna Ameaçada Low Poly é um pacote **livre, em domínio público (CC0 1.0)**, de
-> **modelos 3D low poly em glTF/GLB** de animais brasileiros **ameaçados de extinção** — onça-pintada,
+> **modelos 3D low poly em glTF/GLB** com foco na fauna brasileira **ameaçada de extinção** — onça-pintada,
 > mico-leão-dourado, tamanduá-bandeira, arara-azul-de-lear, gavião-real, tartaruga-de-couro, mero, tubarões, raias,
-> borboletas, corais e muitos outros. As espécies e as categorias de ameaça (CR, EN, VU) vêm do *Livro Vermelho da
+> borboletas, corais e muitos outros. As categorias de conservação vêm do *Livro Vermelho da
 > Fauna Brasileira Ameaçada de Extinção* (ICMBio, 2018). Cores chapadas, sem textura, no máximo 800 triângulos por
 > modelo. Funciona em Godot, Unity, Unreal, three.js, Babylon.js e Blender. Uso comercial liberado e atribuição
 > opcional.
@@ -58,19 +60,18 @@ modifique e redistribua. Atribuição é opcional (veja [CITATION.cff](CITATION.
 4. Cada animal foi modelado a partir das fotos de referência, focando nas marcas que o identificam (cores, pintas,
    listras, formato do bico e do corpo).
 
-> As categorias seguem o Livro Vermelho de 2018 (Portarias MMA nº 444 e 445/2014). Algumas espécies foram
-> reavaliadas depois; confira a lista nacional vigente (*Portaria MMA nº 148/2022*) para o status atual.
+> As categorias refletem a avaliação de 2018. A coleção complementar preserva os modelos LC (Menos Preocupante) e DD (Dados Insuficientes). O filtro **Ameaçadas** do laboratório inclui apenas CR, EN e VU.
 
 ## Catálogo
 
 <!-- catalogo:inicio -->
-**450 espécies** em 6 grupos (99 CR, 150 EN, 201 VU).
+**450 espécies** em 6 grupos. 440 ameaçadas (95 CR, 147 EN, 198 VU) e 10 complementares (7 LC, 3 DD).
 
 ### Mamíferos · Mammals (94)
 
 ![Modelos 3D low poly de mamíferos ameaçados do Brasil](previews/mamiferos.jpg)
 
-| | Modelo | Espécie | Ameaça | Tamanho real | Tris |
+| | Modelo | Espécie | Categoria | Tamanho real | Tris |
 |---|---|---|:---:|---:|---:|
 | <img src="previews/mamiferos/anta.jpg" width="110" alt="Anta (Tapirus terrestris) low poly"> | [**Anta**](models/mamiferos/anta.glb)<br>`anta` | [*Tapirus terrestris*](https://www.inaturalist.org/taxa/43353) | <abbr title="Vulnerável">VU</abbr> | 2,2 m | 512 |
 | <img src="previews/mamiferos/ariranha.jpg" width="110" alt="Ariranha (Pteronura brasiliensis) low poly"> | [**Ariranha**](models/mamiferos/ariranha.glb)<br>`ariranha` | [*Pteronura brasiliensis*](https://www.inaturalist.org/taxa/41845) | <abbr title="Vulnerável">VU</abbr> | 1,7 m | 478 |
@@ -134,7 +135,7 @@ modifique e redistribua. Atribuição é opcional (veja [CITATION.cff](CITATION.
 | <img src="previews/mamiferos/ourico_preto.jpg" width="110" alt="Ouriço-preto (Chaetomys subspinosus) low poly"> | [**Ouriço-preto**](models/mamiferos/ourico_preto.glb)<br>`ourico_preto` | [*Chaetomys subspinosus*](https://www.inaturalist.org/taxa/43995) | <abbr title="Vulnerável">VU</abbr> | 85 cm | 604 |
 | <img src="previews/mamiferos/peixe_boi_da_amazonia.jpg" width="110" alt="Peixe-boi-da-amazônia (Trichechus inunguis) low poly"> | [**Peixe-boi-da-amazônia**](models/mamiferos/peixe_boi_da_amazonia.glb)<br>`peixe_boi_da_amazonia` | [*Trichechus inunguis*](https://www.inaturalist.org/taxa/46319) | <abbr title="Vulnerável">VU</abbr> | 2,8 m | 272 |
 | <img src="previews/mamiferos/peixe_boi_marinho.jpg" width="110" alt="Peixe-boi-marinho (Trichechus manatus) low poly"> | [**Peixe-boi-marinho**](models/mamiferos/peixe_boi_marinho.glb)<br>`peixe_boi_marinho` | [*Trichechus manatus*](https://www.inaturalist.org/taxa/46316) | <abbr title="Em Perigo">EN</abbr> | 3,5 m | 404 |
-| <img src="previews/mamiferos/prea.jpg" width="110" alt="Preá (Cavia fulgida) low poly"> | [**Preá**](models/mamiferos/prea.glb)<br>`prea` | [*Cavia fulgida*](https://www.inaturalist.org/taxa/43814) | <abbr title="Criticamente em Perigo">CR</abbr> | 25 cm | 440 |
+| <img src="previews/mamiferos/prea.jpg" width="110" alt="Preá (Cavia fulgida) low poly"> | [**Preá**](models/mamiferos/prea.glb)<br>`prea` | [*Cavia fulgida*](https://www.inaturalist.org/taxa/43814) | <abbr title="Menos Preocupante">LC</abbr> | 25 cm | 440 |
 | <img src="previews/mamiferos/preguica_de_coleira.jpg" width="110" alt="Preguiça-de-coleira (Bradypus torquatus) low poly"> | [**Preguiça-de-coleira**](models/mamiferos/preguica_de_coleira.glb)<br>`preguica_de_coleira` | [*Bradypus torquatus*](https://www.inaturalist.org/taxa/47066) | <abbr title="Vulnerável">VU</abbr> | 75 cm | 480 |
 | <img src="previews/mamiferos/queixada.jpg" width="110" alt="Queixada (Tayassu pecari) low poly"> | [**Queixada**](models/mamiferos/queixada.glb)<br>`queixada` | [*Tayassu pecari*](https://www.inaturalist.org/taxa/42115) | <abbr title="Vulnerável">VU</abbr> | 1,2 m | 392 |
 | <img src="previews/mamiferos/raposa_do_campo.jpg" width="110" alt="Raposa-do-campo (Lycalopex vetulus) low poly"> | [**Raposa-do-campo**](models/mamiferos/raposa_do_campo.glb)<br>`raposa_do_campo` | [*Lycalopex vetulus*](https://www.inaturalist.org/taxa/516127) | <abbr title="Vulnerável">VU</abbr> | 95 cm | 512 |
@@ -149,7 +150,7 @@ modifique e redistribua. Atribuição é opcional (veja [CITATION.cff](CITATION.
 | <img src="previews/mamiferos/rato_do_mato_lamia.jpg" width="110" alt="Rato-do-mato (Euryoryzomys lamia) low poly"> | [**Rato-do-mato**](models/mamiferos/rato_do_mato_lamia.glb)<br>`rato_do_mato_lamia` | [*Euryoryzomys lamia*](https://www.inaturalist.org/taxa/74332) | <abbr title="Em Perigo">EN</abbr> | 30 cm | 412 |
 | <img src="previews/mamiferos/rato_do_mato_oenax.jpg" width="110" alt="Rato-do-mato (Wilfredomys oenax) low poly"> | [**Rato-do-mato**](models/mamiferos/rato_do_mato_oenax.glb)<br>`rato_do_mato_oenax` | [*Wilfredomys oenax*](https://www.inaturalist.org/taxa/45754) | <abbr title="Em Perigo">EN</abbr> | 33 cm | 420 |
 | <img src="previews/mamiferos/rato_goytaca.jpg" width="110" alt="Rato-goytacá (Cerradomys goytaca) low poly"> | [**Rato-goytacá**](models/mamiferos/rato_goytaca.glb)<br>`rato_goytaca` | [*Cerradomys goytaca*](https://www.inaturalist.org/taxa/907321) | <abbr title="Em Perigo">EN</abbr> | 30 cm | 492 |
-| <img src="previews/mamiferos/rato_tomentosus.jpg" width="110" alt="Rato (Kunsia tomentosus) low poly"> | [**Rato**](models/mamiferos/rato_tomentosus.glb)<br>`rato_tomentosus` | [*Kunsia tomentosus*](https://www.inaturalist.org/taxa/44996) | <abbr title="Em Perigo">EN</abbr> | 45 cm | 428 |
+| <img src="previews/mamiferos/rato_tomentosus.jpg" width="110" alt="Rato (Kunsia tomentosus) low poly"> | [**Rato**](models/mamiferos/rato_tomentosus.glb)<br>`rato_tomentosus` | [*Kunsia tomentosus*](https://www.inaturalist.org/taxa/44996) | <abbr title="Dados Insuficientes">DD</abbr> | 45 cm | 428 |
 | <img src="previews/mamiferos/sagui_da_serra_claro.jpg" width="110" alt="Sagui-da-serra-claro (Callithrix flaviceps) low poly"> | [**Sagui-da-serra-claro**](models/mamiferos/sagui_da_serra_claro.glb)<br>`sagui_da_serra_claro` | [*Callithrix flaviceps*](https://www.inaturalist.org/taxa/43378) | <abbr title="Em Perigo">EN</abbr> | 50 cm | 540 |
 | <img src="previews/mamiferos/sagui_da_serra_escuro.jpg" width="110" alt="Sagui-da-serra-escuro (Callithrix aurita) low poly"> | [**Sagui-da-serra-escuro**](models/mamiferos/sagui_da_serra_escuro.glb)<br>`sagui_da_serra_escuro` | [*Callithrix aurita*](https://www.inaturalist.org/taxa/43375) | <abbr title="Em Perigo">EN</abbr> | 50 cm | 560 |
 | <img src="previews/mamiferos/sagui_una.jpg" width="110" alt="Sagui-una (Saguinus niger) low poly"> | [**Sagui-una**](models/mamiferos/sagui_una.glb)<br>`sagui_una` | [*Saguinus niger*](https://www.inaturalist.org/taxa/75057) | <abbr title="Vulnerável">VU</abbr> | 60 cm | 476 |
@@ -171,7 +172,7 @@ modifique e redistribua. Atribuição é opcional (veja [CITATION.cff](CITATION.
 
 ![Modelos 3D low poly de aves ameaçados do Brasil](previews/aves.jpg)
 
-| | Modelo | Espécie | Ameaça | Tamanho real | Tris |
+| | Modelo | Espécie | Categoria | Tamanho real | Tris |
 |---|---|---|:---:|---:|---:|
 | <img src="previews/aves/aguia_cinzenta.jpg" width="110" alt="Águia-cinzenta (Urubitinga coronata) low poly"> | [**Águia-cinzenta**](models/aves/aguia_cinzenta.glb)<br>`aguia_cinzenta` | [*Urubitinga coronata*](https://www.inaturalist.org/taxa/201039) | <abbr title="Em Perigo">EN</abbr> | 80 cm | 446 |
 | <img src="previews/aves/albatroz_de_nariz_amarelo.jpg" width="110" alt="Albatroz-de-nariz-amarelo (Thalassarche chlororhynchos) low poly"> | [**Albatroz-de-nariz-amarelo**](models/aves/albatroz_de_nariz_amarelo.glb)<br>`albatroz_de_nariz_amarelo` | [*Thalassarche chlororhynchos*](https://www.inaturalist.org/taxa/1506786) | <abbr title="Em Perigo">EN</abbr> | 2,0 m | 290 |
@@ -183,7 +184,7 @@ modifique e redistribua. Atribuição é opcional (veja [CITATION.cff](CITATION.
 | <img src="previews/aves/anambezinho.jpg" width="110" alt="Anambezinho (Iodopleura pipra) low poly"> | [**Anambezinho**](models/aves/anambezinho.glb)<br>`anambezinho` | [*Iodopleura pipra*](https://www.inaturalist.org/taxa/8869) | <abbr title="Em Perigo">EN</abbr> | 10 cm | 510 |
 | <img src="previews/aves/andarilho.jpg" width="110" alt="Andarilho (Geositta poeciloptera) low poly"> | [**Andarilho**](models/aves/andarilho.glb)<br>`andarilho` | [*Geositta poeciloptera*](https://www.inaturalist.org/taxa/10751) | <abbr title="Em Perigo">EN</abbr> | 12 cm | 550 |
 | <img src="previews/aves/apuim_de_cauda_amarela.jpg" width="110" alt="Apuim-de-cauda-amarela (Touit surdus) low poly"> | [**Apuim-de-cauda-amarela**](models/aves/apuim_de_cauda_amarela.glb)<br>`apuim_de_cauda_amarela` | [*Touit surdus*](https://www.inaturalist.org/taxa/73513) | <abbr title="Vulnerável">VU</abbr> | 16 cm | 464 |
-| <img src="previews/aves/arapacu_beija_flor.jpg" width="110" alt="Arapaçu-beija-flor (Campylorhamphus trochilirostris) low poly"> | [**Arapaçu-beija-flor**](models/aves/arapacu_beija_flor.glb)<br>`arapacu_beija_flor` | [*Campylorhamphus trochilirostris*](https://www.inaturalist.org/taxa/11201) | <abbr title="Em Perigo">EN</abbr> | 25 cm | 678 |
+| <img src="previews/aves/arapacu_beija_flor.jpg" width="110" alt="Arapaçu-beija-flor (Campylorhamphus trochilirostris) low poly"> | [**Arapaçu-beija-flor**](models/aves/arapacu_beija_flor.glb)<br>`arapacu_beija_flor` | [*Campylorhamphus trochilirostris*](https://www.inaturalist.org/taxa/11201) | <abbr title="Menos Preocupante">LC</abbr> | 25 cm | 678 |
 | <img src="previews/aves/arapacu_rajado_do_nordeste.jpg" width="110" alt="Arapaçu-rajado-do-nordeste (Xiphorhynchus atlanticus) low poly"> | [**Arapaçu-rajado-do-nordeste**](models/aves/arapacu_rajado_do_nordeste.glb)<br>`arapacu_rajado_do_nordeste` | [*Xiphorhynchus atlanticus*](https://www.inaturalist.org/taxa/980036) | <abbr title="Vulnerável">VU</abbr> | 20 cm | 718 |
 | <img src="previews/aves/arara_azul_de_lear.jpg" width="110" alt="Arara-azul-de-lear (Anodorhynchus leari) low poly"> | [**Arara-azul-de-lear**](models/aves/arara_azul_de_lear.glb)<br>`arara_azul_de_lear` | [*Anodorhynchus leari*](https://www.inaturalist.org/taxa/18937) | <abbr title="Em Perigo">EN</abbr> | 72 cm | 372 |
 | <img src="previews/aves/ararajuba.jpg" width="110" alt="Ararajuba (Guaruba guarouba) low poly"> | [**Ararajuba**](models/aves/ararajuba.glb)<br>`ararajuba` | [*Guaruba guarouba*](https://www.inaturalist.org/taxa/72901) | <abbr title="Vulnerável">VU</abbr> | 34 cm | 356 |
@@ -285,7 +286,7 @@ modifique e redistribua. Atribuição é opcional (veja [CITATION.cff](CITATION.
 
 ![Modelos 3D low poly de répteis ameaçados do Brasil](previews/repteis.jpg)
 
-| | Modelo | Espécie | Ameaça | Tamanho real | Tris |
+| | Modelo | Espécie | Categoria | Tamanho real | Tris |
 |---|---|---|:---:|---:|---:|
 | <img src="previews/repteis/cagado_de_hogei.jpg" width="110" alt="Cágado-de-hogei (Mesoclemmys hogei) low poly"> | [**Cágado-de-hogei**](models/repteis/cagado_de_hogei.glb)<br>`cagado_de_hogei` | [*Mesoclemmys hogei*](https://www.inaturalist.org/taxa/1366915) | <abbr title="Criticamente em Perigo">CR</abbr> | 35 cm | 400 |
 | <img src="previews/repteis/calango_amathites.jpg" width="110" alt="Calango (Eurolophosaurus amathites) low poly"> | [**Calango**](models/repteis/calango_amathites.glb)<br>`calango_amathites` | [*Eurolophosaurus amathites*](https://www.inaturalist.org/taxa/38997) | <abbr title="Em Perigo">EN</abbr> | 15 cm | 442 |
@@ -314,8 +315,8 @@ modifique e redistribua. Atribuição é opcional (veja [CITATION.cff](CITATION.
 | <img src="previews/repteis/iguaninha_azul.jpg" width="110" alt="Iguaninha-azul (Stenocercus azureus) low poly"> | [**Iguaninha-azul**](models/repteis/iguaninha_azul.glb)<br>`iguaninha_azul` | [*Stenocercus azureus*](https://www.inaturalist.org/taxa/39048) | <abbr title="Em Perigo">EN</abbr> | 20 cm | 654 |
 | <img src="previews/repteis/iguaninha_dumerilii.jpg" width="110" alt="Iguaninha (Stenocercus dumerilii) low poly"> | [**Iguaninha**](models/repteis/iguaninha_dumerilii.glb)<br>`iguaninha_dumerilii` | [*Stenocercus dumerilii*](https://www.inaturalist.org/taxa/113141) | <abbr title="Vulnerável">VU</abbr> | 25 cm | 474 |
 | <img src="previews/repteis/jararaca_das_alcatrazes.jpg" width="110" alt="Jararaca-das-alcatrazes (Bothrops alcatraz) low poly"> | [**Jararaca-das-alcatrazes**](models/repteis/jararaca_das_alcatrazes.glb)<br>`jararaca_das_alcatrazes` | [*Bothrops alcatraz*](https://www.inaturalist.org/taxa/539410) | <abbr title="Criticamente em Perigo">CR</abbr> | 50 cm | 582 |
-| <img src="previews/repteis/jararaca_pintada.jpg" width="110" alt="Jararaca-pintada (Bothrops diporus) low poly"> | [**Jararaca-pintada**](models/repteis/jararaca_pintada.glb)<br>`jararaca_pintada` | [*Bothrops diporus*](https://www.inaturalist.org/taxa/539036) | <abbr title="Criticamente em Perigo">CR</abbr> | 90 cm | 714 |
-| <img src="previews/repteis/jararacucu.jpg" width="110" alt="Jararacuçu (Bothrops jararacussu) low poly"> | [**Jararacuçu**](models/repteis/jararacucu.glb)<br>`jararacucu` | [*Bothrops jararacussu*](https://www.inaturalist.org/taxa/83877) | <abbr title="Em Perigo">EN</abbr> | 1,8 m | 794 |
+| <img src="previews/repteis/jararaca_pintada.jpg" width="110" alt="Jararaca-pintada (Bothrops diporus) low poly"> | [**Jararaca-pintada**](models/repteis/jararaca_pintada.glb)<br>`jararaca_pintada` | [*Bothrops diporus*](https://www.inaturalist.org/taxa/539036) | <abbr title="Menos Preocupante">LC</abbr> | 90 cm | 714 |
+| <img src="previews/repteis/jararacucu.jpg" width="110" alt="Jararacuçu (Bothrops jararacussu) low poly"> | [**Jararacuçu**](models/repteis/jararacucu.glb)<br>`jararacucu` | [*Bothrops jararacussu*](https://www.inaturalist.org/taxa/83877) | <abbr title="Menos Preocupante">LC</abbr> | 1,8 m | 794 |
 | <img src="previews/repteis/jararacucu_tapete.jpg" width="110" alt="Jararacuçu-tapete (Bothrops pirajai) low poly"> | [**Jararacuçu-tapete**](models/repteis/jararacucu_tapete.glb)<br>`jararacucu_tapete` | [*Bothrops pirajai*](https://www.inaturalist.org/taxa/30769) | <abbr title="Em Perigo">EN</abbr> | 1,3 m | 714 |
 | <img src="previews/repteis/jiboia_amarela.jpg" width="110" alt="Jiboia-amarela (Corallus cropanii) low poly"> | [**Jiboia-amarela**](models/repteis/jiboia_amarela.glb)<br>`jiboia_amarela` | [*Corallus cropanii*](https://www.inaturalist.org/taxa/32086) | <abbr title="Vulnerável">VU</abbr> | 1,7 m | 778 |
 | <img src="previews/repteis/jiboinha_grapiuna.jpg" width="110" alt="Jiboinha-grapiúna (Tropidophis grapiuna) low poly"> | [**Jiboinha-grapiúna**](models/repteis/jiboinha_grapiuna.glb)<br>`jiboinha_grapiuna` | [*Tropidophis grapiuna*](https://www.inaturalist.org/taxa/200607) | <abbr title="Vulnerável">VU</abbr> | 40 cm | 704 |
@@ -343,7 +344,7 @@ modifique e redistribua. Atribuição é opcional (veja [CITATION.cff](CITATION.
 
 ![Modelos 3D low poly de anfíbios ameaçados do Brasil](previews/anfibios.jpg)
 
-| | Modelo | Espécie | Ameaça | Tamanho real | Tris |
+| | Modelo | Espécie | Categoria | Tamanho real | Tris |
 |---|---|---|:---:|---:|---:|
 | <img src="previews/anfibios/perereca_de_alcatrazes.jpg" width="110" alt="Perereca-de-alcatrazes (Ololygon alcatraz) low poly"> | [**Perereca-de-alcatrazes**](models/anfibios/perereca_de_alcatrazes.glb)<br>`perereca_de_alcatrazes` | [*Ololygon alcatraz*](https://www.inaturalist.org/taxa/1530442) | <abbr title="Criticamente em Perigo">CR</abbr> | 2 cm | 544 |
 | <img src="previews/anfibios/perereca_de_bromelia.jpg" width="110" alt="Perereca-de-bromélia (Xenohyla truncata) low poly"> | [**Perereca-de-bromélia**](models/anfibios/perereca_de_bromelia.glb)<br>`perereca_de_bromelia` | [*Xenohyla truncata*](https://www.inaturalist.org/taxa/24449) | <abbr title="Em Perigo">EN</abbr> | 4 cm | 608 |
@@ -377,7 +378,7 @@ modifique e redistribua. Atribuição é opcional (veja [CITATION.cff](CITATION.
 
 ![Modelos 3D low poly de peixes ameaçados do Brasil](previews/peixes.jpg)
 
-| | Modelo | Espécie | Ameaça | Tamanho real | Tris |
+| | Modelo | Espécie | Categoria | Tamanho real | Tris |
 |---|---|---|:---:|---:|---:|
 | <img src="previews/peixes/acara.jpg" width="110" alt="Acará (Gymnogeophagus setequedas) low poly"> | [**Acará**](models/peixes/acara.glb)<br>`acara` | [*Gymnogeophagus setequedas*](https://www.inaturalist.org/taxa/605031) | <abbr title="Em Perigo">EN</abbr> | 15 cm | 784 |
 | <img src="previews/peixes/acari_vampiro.jpg" width="110" alt="Acari-vampiro (Leporacanthicus joselimai) low poly"> | [**Acari-vampiro**](models/peixes/acari_vampiro.glb)<br>`acari_vampiro` | [*Leporacanthicus joselimai*](https://www.inaturalist.org/taxa/616566) | <abbr title="Vulnerável">VU</abbr> | 30 cm | 584 |
@@ -483,7 +484,7 @@ modifique e redistribua. Atribuição é opcional (veja [CITATION.cff](CITATION.
 
 ![Modelos 3D low poly de invertebrados ameaçados do Brasil](previews/invertebrados.jpg)
 
-| | Modelo | Espécie | Ameaça | Tamanho real | Tris |
+| | Modelo | Espécie | Categoria | Tamanho real | Tris |
 |---|---|---|:---:|---:|---:|
 | <img src="previews/invertebrados/anemona_gigante.jpg" width="110" alt="Anêmona-gigante (Condylactis gigantea) low poly"> | [**Anêmona-gigante**](models/invertebrados/anemona_gigante.glb)<br>`anemona_gigante` | [*Condylactis gigantea*](https://www.inaturalist.org/taxa/128110) | <abbr title="Em Perigo">EN</abbr> | 30 cm | 736 |
 | <img src="previews/invertebrados/arua_do_brejo.jpg" width="110" alt="Aruá-do-brejo (Pomacea sordida) low poly"> | [**Aruá-do-brejo**](models/invertebrados/arua_do_brejo.glb)<br>`arua_do_brejo` | [*Pomacea sordida*](https://www.inaturalist.org/taxa/920396) | <abbr title="Em Perigo">EN</abbr> | 7 cm | 488 |
@@ -536,15 +537,15 @@ modifique e redistribua. Atribuição é opcional (veja [CITATION.cff](CITATION.
 | <img src="previews/invertebrados/formiga_lucida.jpg" width="110" alt="Formiga (Dinoponera lucida) low poly"> | [**Formiga**](models/invertebrados/formiga_lucida.glb)<br>`formiga_lucida` | [*Dinoponera lucida*](https://www.inaturalist.org/taxa/710079) | <abbr title="Em Perigo">EN</abbr> | 4 cm | 350 |
 | <img src="previews/invertebrados/guaiamum.jpg" width="110" alt="Guaiamum (Cardisoma guanhumi) low poly"> | [**Guaiamum**](models/invertebrados/guaiamum.glb)<br>`guaiamum` | [*Cardisoma guanhumi*](https://www.inaturalist.org/taxa/54952) | <abbr title="Criticamente em Perigo">CR</abbr> | 30 cm | 468 |
 | <img src="previews/invertebrados/lesma_renschi.jpg" width="110" alt="Lesma (Phyllocaulis renschi) low poly"> | [**Lesma**](models/invertebrados/lesma_renschi.glb)<br>`lesma_renschi` | [*Phyllocaulis renschi*](https://www.inaturalist.org/taxa/1201451) | <abbr title="Em Perigo">EN</abbr> | 10 cm | 348 |
-| <img src="previews/invertebrados/libelula_ancilla.jpg" width="110" alt="Libélula (Idioneura ancilla) low poly"> | [**Libélula**](models/invertebrados/libelula_ancilla.glb)<br>`libelula_ancilla` | [*Idioneura ancilla*](https://www.inaturalist.org/taxa/103311) | <abbr title="Criticamente em Perigo">CR</abbr> | 4 cm | 320 |
+| <img src="previews/invertebrados/libelula_ancilla.jpg" width="110" alt="Libélula (Idioneura ancilla) low poly"> | [**Libélula**](models/invertebrados/libelula_ancilla.glb)<br>`libelula_ancilla` | [*Idioneura ancilla*](https://www.inaturalist.org/taxa/103311) | <abbr title="Menos Preocupante">LC</abbr> | 4 cm | 320 |
 | <img src="previews/invertebrados/libelula_cornicauda.jpg" width="110" alt="Libélula (Aceratobasis cornicauda) low poly"> | [**Libélula**](models/invertebrados/libelula_cornicauda.glb)<br>`libelula_cornicauda` | [*Aceratobasis cornicauda*](https://www.inaturalist.org/taxa/197476) | <abbr title="Vulnerável">VU</abbr> | 4 cm | 296 |
 | <img src="previews/invertebrados/libelula_eduardoi.jpg" width="110" alt="Libélula (Rhionaeschna eduardoi) low poly"> | [**Libélula**](models/invertebrados/libelula_eduardoi.glb)<br>`libelula_eduardoi` | [*Rhionaeschna eduardoi*](https://www.inaturalist.org/taxa/562401) | <abbr title="Em Perigo">EN</abbr> | 10 cm | 440 |
 | <img src="previews/invertebrados/libelula_januaria.jpg" width="110" alt="Libélula (Castoraeschna januaria) low poly"> | [**Libélula**](models/invertebrados/libelula_januaria.glb)<br>`libelula_januaria` | [*Castoraeschna januaria*](https://www.inaturalist.org/taxa/562263) | <abbr title="Vulnerável">VU</abbr> | 10 cm | 456 |
-| <img src="previews/invertebrados/libelula_lucia.jpg" width="110" alt="Libélula (Forcepsioneura lucia) low poly"> | [**Libélula**](models/invertebrados/libelula_lucia.glb)<br>`libelula_lucia` | [*Forcepsioneura lucia*](https://www.inaturalist.org/taxa/197405) | <abbr title="Vulnerável">VU</abbr> | 4 cm | 284 |
-| <img src="previews/invertebrados/libelula_machadoi.jpg" width="110" alt="Libélula (Inpabasis machadoi) low poly"> | [**Libélula**](models/invertebrados/libelula_machadoi.glb)<br>`libelula_machadoi` | [*Inpabasis machadoi*](https://www.inaturalist.org/taxa/197686) | <abbr title="Vulnerável">VU</abbr> | 4 cm | 272 |
-| <img src="previews/invertebrados/libelula_nehalennia.jpg" width="110" alt="Libélula (Epipotoneura nehalennia) low poly"> | [**Libélula**](models/invertebrados/libelula_nehalennia.glb)<br>`libelula_nehalennia` | [*Epipotoneura nehalennia*](https://www.inaturalist.org/taxa/100207) | <abbr title="Criticamente em Perigo">CR</abbr> | 4 cm | 348 |
+| <img src="previews/invertebrados/libelula_lucia.jpg" width="110" alt="Libélula (Forcepsioneura lucia) low poly"> | [**Libélula**](models/invertebrados/libelula_lucia.glb)<br>`libelula_lucia` | [*Forcepsioneura lucia*](https://www.inaturalist.org/taxa/197405) | <abbr title="Dados Insuficientes">DD</abbr> | 4 cm | 284 |
+| <img src="previews/invertebrados/libelula_machadoi.jpg" width="110" alt="Libélula (Inpabasis machadoi) low poly"> | [**Libélula**](models/invertebrados/libelula_machadoi.glb)<br>`libelula_machadoi` | [*Inpabasis machadoi*](https://www.inaturalist.org/taxa/197686) | <abbr title="Menos Preocupante">LC</abbr> | 4 cm | 272 |
+| <img src="previews/invertebrados/libelula_nehalennia.jpg" width="110" alt="Libélula (Epipotoneura nehalennia) low poly"> | [**Libélula**](models/invertebrados/libelula_nehalennia.glb)<br>`libelula_nehalennia` | [*Epipotoneura nehalennia*](https://www.inaturalist.org/taxa/100207) | <abbr title="Dados Insuficientes">DD</abbr> | 4 cm | 348 |
 | <img src="previews/invertebrados/libelula_petiense.jpg" width="110" alt="Libélula (Heteragrion petiense) low poly"> | [**Libélula**](models/invertebrados/libelula_petiense.glb)<br>`libelula_petiense` | [*Heteragrion petiense*](https://www.inaturalist.org/taxa/197268) | <abbr title="Em Perigo">EN</abbr> | 5 cm | 344 |
-| <img src="previews/invertebrados/libelula_rosea.jpg" width="110" alt="Libélula (Inpabasis rosea) low poly"> | [**Libélula**](models/invertebrados/libelula_rosea.glb)<br>`libelula_rosea` | [*Inpabasis rosea*](https://www.inaturalist.org/taxa/197685) | <abbr title="Vulnerável">VU</abbr> | 4 cm | 272 |
+| <img src="previews/invertebrados/libelula_rosea.jpg" width="110" alt="Libélula (Inpabasis rosea) low poly"> | [**Libélula**](models/invertebrados/libelula_rosea.glb)<br>`libelula_rosea` | [*Inpabasis rosea*](https://www.inaturalist.org/taxa/197685) | <abbr title="Menos Preocupante">LC</abbr> | 4 cm | 272 |
 | <img src="previews/invertebrados/libelula_tessellata.jpg" width="110" alt="Libélula (Macrothemis tessellata) low poly"> | [**Libélula**](models/invertebrados/libelula_tessellata.glb)<br>`libelula_tessellata` | [*Macrothemis tessellata*](https://www.inaturalist.org/taxa/563122) | <abbr title="Vulnerável">VU</abbr> | 6 cm | 424 |
 | <img src="previews/invertebrados/mariposa_esfinge.jpg" width="110" alt="Mariposa-esfinge (Aleuron prominens) low poly"> | [**Mariposa-esfinge**](models/invertebrados/mariposa_esfinge.glb)<br>`mariposa_esfinge` | [*Aleuron prominens*](https://www.inaturalist.org/taxa/1254428) | <abbr title="Vulnerável">VU</abbr> | 7 cm | 368 |
 | <img src="previews/invertebrados/mariposa_monticola.jpg" width="110" alt="Mariposa (Dirphia monticola) low poly"> | [**Mariposa**](models/invertebrados/mariposa_monticola.glb)<br>`mariposa_monticola` | [*Dirphia monticola*](https://www.inaturalist.org/taxa/1254427) | <abbr title="Vulnerável">VU</abbr> | 8 cm | 396 |

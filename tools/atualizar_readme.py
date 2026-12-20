@@ -23,16 +23,16 @@ GRUPOS = [
     ('invertebrados', 'Invertebrados', 'Invertebrates'),
 ]
 AMEACA = {
-    'en': {'CR': 'Critically Endangered', 'EN': 'Endangered', 'VU': 'Vulnerable'},
-    'pt': {'CR': 'Criticamente em Perigo', 'EN': 'Em Perigo', 'VU': 'Vulnerável'},
+    'en': {'CR': 'Critically Endangered', 'EN': 'Endangered', 'VU': 'Vulnerable', 'LC': 'Least Concern', 'DD': 'Data Deficient'},
+    'pt': {'CR': 'Criticamente em Perigo', 'EN': 'Em Perigo', 'VU': 'Vulnerável', 'LC': 'Menos Preocupante', 'DD': 'Dados Insuficientes'},
 }
 
 TEXTOS = {
-    'en': {'arquivo': 'README.md', 'total': '**{n} species** in {c} groups ({cr} CR, {en_} EN, {vu} VU).',
+    'en': {'arquivo': 'README.md', 'total': '**{n} species** in {c} groups. {risk} threatened ({CR} CR, {EN} EN, {VU} VU) and {extra} supplementary ({LC} LC, {DD} DD).',
            'cabecalho': ['| | Model | Species | Status | Real size | Tris |', '|---|---|---|:---:|---:|---:|'],
            'img': 'Low poly 3D models of threatened Brazilian {x}'},
-    'pt': {'arquivo': 'README.pt-BR.md', 'total': '**{n} espécies** em {c} grupos ({cr} CR, {en_} EN, {vu} VU).',
-           'cabecalho': ['| | Modelo | Espécie | Ameaça | Tamanho real | Tris |', '|---|---|---|:---:|---:|---:|'],
+    'pt': {'arquivo': 'README.pt-BR.md', 'total': '**{n} espécies** em {c} grupos. {risk} ameaçadas ({CR} CR, {EN} EN, {VU} VU) e {extra} complementares ({LC} LC, {DD} DD).',
+           'cabecalho': ['| | Modelo | Espécie | Categoria | Tamanho real | Tris |', '|---|---|---|:---:|---:|---:|'],
            'img': 'Modelos 3D low poly de {x} ameaçados do Brasil'},
 }
 
@@ -56,10 +56,11 @@ def main():
     for m in catalogo.values():
         por_cat.setdefault(m['categoria'], []).append(m)
     total = len(catalogo)
-    cont = {k: sum(1 for m in catalogo.values() if m['ameaca'].startswith(k)) for k in ('CR', 'EN', 'VU')}
+    cont = {k: sum(1 for m in catalogo.values() if m['ameaca'].startswith(k)) for k in AMEACA['pt']}
 
     for lingua, t in TEXTOS.items():
-        linhas = [t['total'].format(n=total, c=len(por_cat), cr=cont['CR'], en_=cont['EN'], vu=cont['VU']), '']
+        linhas = [t['total'].format(n=total, c=len(por_cat), risk=total-cont['LC']-cont['DD'],
+                                    extra=cont['LC']+cont['DD'], **cont), '']
         for cat, pt, en in GRUPOS:
             itens = sorted(por_cat.get(cat, []), key=lambda m: m['id'])
             if not itens:

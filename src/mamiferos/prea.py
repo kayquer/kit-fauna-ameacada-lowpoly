@@ -9,7 +9,7 @@ from _moldes import mamiferos_gerais as M  # noqa: E402
 ESPECIE = 'Cavia fulgida'
 NOME = 'Preá'
 NOME_EN = 'Shiny guinea pig'
-CATEGORIA = 'CR'
+CATEGORIA = 'LC'
 TAMANHO_REAL = 0.25
 
 

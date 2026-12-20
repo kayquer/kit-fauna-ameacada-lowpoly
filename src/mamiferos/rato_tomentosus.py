@@ -9,7 +9,7 @@ from _moldes import mamiferos_gerais as M  # noqa: E402
 ESPECIE = 'Kunsia tomentosus'
 NOME = 'Rato'
 NOME_EN = 'Woolly giant rat'
-CATEGORIA = 'EN'
+CATEGORIA = 'DD'
 TAMANHO_REAL = 0.45
 
 

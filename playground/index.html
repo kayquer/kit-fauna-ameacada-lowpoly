@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FaunaBR · Laboratório 3D</title>
+<link rel="stylesheet" href="/playground/style.css">
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<body>
+<header><strong><svg viewBox="0 0 40 40" width="34" aria-hidden="true"><path fill="#cef774" d="M2 5L20 13 38 5 33 27 20 36 7 27Z"/><path fill="#193b31" d="M8 15L17 18 17 23ZM32 15L23 18 23 23ZM16 26H24L20 30Z"/></svg>FaunaBR</strong><span>Laboratório 3D</span><a href="https://github.com/kayquer/kit-fauna-ameacada-lowpoly">GitHub ↗</a></header>
+<main>
+<aside>
+<h2>Espécies <small id="count"></small></h2>
+<input id="search" type="search" placeholder="Buscar por nome ou espécie" aria-label="Buscar espécie">
+<div class="row"><select id="group" aria-label="Grupo"><option value="">Todos os grupos</option></select>
+<select id="risk" aria-label="Categoria de conservação"><option value="">Categoria</option><option value="threatened">Ameaçadas</option><option>LC</option><option>DD</option><option>VU</option><option>EN</option><option>CR</option></select></div>
+<select id="movement" aria-label="Tipo de movimento"><option value="">Todos os movimentos</option></select>
+<nav></nav>
+</aside>
+<article>
+<div id="tools">
+<div role="group" aria-label="Malha"><button id="low" aria-pressed="false">Low poly</button><button id="high" aria-pressed="true" title="Subdivisão e suavização da malha original">Detalhado</button></div>
+<select id="habitat" aria-label="Ambiente"><option value="auto">Habitat da espécie</option><option value="">Estúdio</option></select>
+<button id="compare" aria-pressed="false">Comparar · 1,75 m</button>
+</div>
+<div id="stage">
+<div id="context"></div>
+<div id="title"><div class="tag"><span id="family"></span> · <span id="status"></span></div>
+<h1></h1><i id="species"></i></div>
+<div id="view"><button id="spin">Girar</button><button id="reset">Centralizar</button></div>
+<output>Carregando…</output>
+<div id="player"><button id="pause">Pausar</button><select id="clip" aria-label="Movimento"></select><select id="speed" aria-label="Velocidade"><option value=".5">0,5×</option><option value="1" selected>1×</option><option value="1.5">1,5×</option></select></div>
+</div>
+<footer><section><div class="tag">Ficha da espécie</div><p id="desc"></p><p id="records"></p><a id="source" target="_blank" rel="noopener">Fonte do cenário ↗</a> <a id="ref" target="_blank" rel="noopener">iNaturalist ↗</a></section>
+<section><div class="tag">Dimensão real</div><p id="size"></p><span id="tris"></span></section>
+<a id="download" download>GLB low poly ↓</a></footer>
+</article>
+</main>
+<script type="module" src="/playground/app.js"></script>
+</body></html>

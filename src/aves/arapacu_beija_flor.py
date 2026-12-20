@@ -9,7 +9,7 @@ from _moldes import aves_passeriformes as M  # noqa: E402
 ESPECIE = 'Campylorhamphus trochilirostris'
 NOME = 'Arapaçu-beija-flor'
 NOME_EN = 'Red-billed scythebill'
-CATEGORIA = 'EN'
+CATEGORIA = 'LC'
 TAMANHO_REAL = 0.25
 
 

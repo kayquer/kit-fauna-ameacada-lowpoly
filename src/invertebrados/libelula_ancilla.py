@@ -9,7 +9,7 @@ from _moldes import invertebrados as M  # noqa: E402
 ESPECIE = 'Idioneura ancilla'
 NOME = 'Libélula'
 NOME_EN = 'Ancilla threadtail'
-CATEGORIA = 'CR'
+CATEGORIA = 'LC'
 TAMANHO_REAL = 0.035
 
 

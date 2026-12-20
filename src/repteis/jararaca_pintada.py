@@ -9,7 +9,7 @@ from _moldes import repteis as M  # noqa: E402
 ESPECIE = 'Bothrops diporus'
 NOME = 'Jararaca-pintada'
 NOME_EN = 'Painted lancehead'
-CATEGORIA = 'CR'
+CATEGORIA = 'LC'
 TAMANHO_REAL = 0.9
 
 

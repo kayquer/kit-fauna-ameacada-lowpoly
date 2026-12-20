@@ -9,7 +9,7 @@ from _moldes import invertebrados as M  # noqa: E402
 ESPECIE = 'Inpabasis machadoi'
 NOME = 'Libélula'
 NOME_EN = "Machado's damselfly"
-CATEGORIA = 'VU'
+CATEGORIA = 'LC'
 TAMANHO_REAL = 0.04
 
 

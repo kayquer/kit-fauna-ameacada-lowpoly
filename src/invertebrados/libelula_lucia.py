@@ -9,7 +9,7 @@ from _moldes import invertebrados as M  # noqa: E402
 ESPECIE = 'Forcepsioneura lucia'
 NOME = 'Libélula'
 NOME_EN = 'Lucia threadtail'
-CATEGORIA = 'VU'
+CATEGORIA = 'DD'
 TAMANHO_REAL = 0.04
 
 
